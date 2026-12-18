@@ -1,3 +1,4 @@
-# Versión de prueba: no indexar. Al publicar en gladiadores.com.co cambiar a "Allow: /" y quitar X-Robots-Tag de _headers.
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://gladiadores.com.co/sitemap.xml

@@ -11,8 +11,8 @@ Lo normal es editar desde el panel: entra a https://app.pagescms.org con la cuen
 - `public/_redirects`: redirecciones 301 desde las URLs del WordPress anterior.
 
 ## Antes de apuntar el dominio
-- Quitar `X-Robots-Tag: noindex` de `public/_headers`.
-- Cambiar `public/robots.txt` a `Allow: /` y agregar el sitemap.
+- ✅ Quitado `X-Robots-Tag: noindex` (18 dic 2026).
+- ✅ robots.txt en `Allow: /` con sitemap (`/sitemap.xml`, generado en src/pages/sitemap.xml.ts).
 
 ## Local
 ```
