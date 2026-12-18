@@ -33,8 +33,8 @@ content:
             type: select
             options:
               values: [GOR Off-Road, GOR Enduro, GON On-Road, Gladiadores Adventure, Gladiadores Motocross]
-          - { name: inicio, label: Fecha de inicio, type: date, description: "Vacía = fecha por definir." }
-          - { name: fin, label: Fecha de fin, type: date, description: "Solo si dura más de un día." }
+          - { name: inicio, label: Fecha de inicio, type: date, default: "", options: { format: yyyy-MM-dd }, description: "Déjala vacía si la fecha está por definir." }
+          - { name: fin, label: Fecha de fin, type: date, default: "", options: { format: yyyy-MM-dd }, description: "Solo si dura más de un día. Para eventos de un día déjala vacía." }
           - { name: fechaTexto, label: Fecha como se muestra, type: string, description: "Ej: 14 y 15 de marzo de 2027" }
           - { name: lugar, label: Lugar, type: string }
           - { name: resumen, label: Resumen, type: text }
