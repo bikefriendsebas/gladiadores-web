@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import { patrocinadores, site } from '../data/site';
+---
+<Base titulo="Patrocinadores" descripcion="Las marcas que respaldan Gladiadores y cómo ser patrocinador del campeonato.">
+  <section class="page-head">
+    <div class="contenedor">
+      <span class="kicker">Patrocinadores</span>
+      <h1>Marcas que confían en nosotros</h1>
+      <p class="lead">Cada válida reúne a más de 400 pilotos y miles de espectadores. Estas marcas lo hacen posible.</p>
+    </div>
+  </section>
+  <section class="seccion" style="padding-top:3rem">
+    <div class="contenedor">
+      <div class="logos">{patrocinadores.map((p) => <div title={p.nombre}><img src={p.logo} alt={p.nombre} loading="lazy" /></div>)}</div>
+    </div>
+  </section>
+  <section class="seccion alt" id="ser-patrocinador">
+    <div class="contenedor split">
+      <div>
+        <span class="kicker">Patrocina</span>
+        <h2>Pon tu marca en la pista</h2>
+        <p class="lead">Presencia en pista, tarima y podios, activaciones con pilotos y familias, contenido en redes y categorías con nombre propio. Armamos la propuesta según tus objetivos.</p>
+        <div class="btns">
+          <a class="btn btn-oro" href={`mailto:${site.email}?subject=Patrocinio%20Gladiadores`}>Escríbenos</a>
+          <a class="btn btn-linea" href={site.whatsapp} target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <img src="/img/fotos/gor-4237.webp" alt="Piloto frente a arco de marca patrocinadora" style="border-radius:var(--radio);aspect-ratio:4/3;object-fit:cover" loading="lazy" />
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,72 @@
+---
+import Base from '../../layouts/Base.astro';
+import Podio from '../../components/Podio.astro';
+import CTA from '../../components/CTA.astro';
+import { eventos, site, type Evento } from '../../data/site';
+import { estado, campeonato } from '../../lib/util';
+
+export function getStaticPaths() {
+  return eventos.map((e) => ({ params: { slug: e.slug }, props: { e } }));
+}
+const { e } = Astro.props as { e: Evento };
+const st = estado(e);
+const { categorias } = campeonato();
+const v = e.validaCampeonato;
+// Ganador de cada categoría en esa válida (más puntos en esa válida).
+const ganadores = v ? categorias.map((c) => {
+  const key = (`v${v}`) as 'v1' | 'v2' | 'v3';
+  const filas = [...c.filas].filter((f) => f[key] > 0).sort((a, b) => b[key] - a[key]).map((f, i) => ({ ...f, pos: i + 1, total: f[key] }));
+  return { ...c, filas };
+}).filter((c) => c.filas.length > 0) : [];
+const ld = {
+  '@context': 'https://schema.org', '@type': 'SportsEvent', name: `Gladiadores · ${e.titulo}`,
+  startDate: e.inicio, endDate: e.fin ?? e.inicio, eventStatus: 'https://schema.org/EventScheduled',
+  location: { '@type': 'Place', name: e.lugar, address: { '@type': 'PostalAddress', addressLocality: e.lugar, addressCountry: 'CO' } },
+  image: new URL(e.foto, site.url).href, organizer: { '@type': 'Organization', name: 'Bikefriend Colombia', url: site.url },
+  description: e.resumen,
+};
+---
+<Base titulo={e.titulo} descripcion={`${e.serie}: ${e.titulo}. ${e.fechaTexto} en ${e.lugar}. ${e.resumen}`} imagen={e.foto}>
+  {e.inicio && <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />}
+  <section class="page-head foto">
+    <img src={e.foto} alt="" />
+    <div class="contenedor">
+      <span class="kicker">{e.serie}</span>
+      <h1>{e.titulo}</h1>
+      <p class="lead"><b>{e.fechaTexto}</b> · {e.lugar}</p>
+      <span class={`chip ${st}`}>{st === 'finalizado' ? 'Evento finalizado' : st === 'proximo' ? 'Próximo evento' : 'Fecha por definir'}</span>
+    </div>
+  </section>
+  <section class="seccion">
+    <div class="contenedor split" style="align-items:start">
+      <div>
+        <h2>El evento</h2>
+        <p class="lead">{e.resumen}</p>
+        {e.nota && <p class="aviso">{e.nota}</p>}
+        {st !== 'finalizado' && (
+          <div class="btns" style="margin-top:1.5rem">
+            <a class="btn btn-oro" href={e.inscripcion ?? site.inscripcionesBiciq} target="_blank" rel="noopener">Inscribirme</a>
+            <a class="btn btn-linea" href={site.sportity} target="_blank" rel="noopener">Horarios en Sportity</a>
+          </div>
+        )}
+      </div>
+      <div class="docs">
+        <h3>Documentos</h3>
+        {(e.documentos ?? [{ titulo: 'Reglamento GOR 2026', url: '/docs/reglamento-gor-2026-v1.pdf' }]).map((d) => (
+          <a href={d.url} target="_blank" rel="noopener"><span>{d.titulo}</span><span class="oro">Descargar ↓</span></a>
+        ))}
+      </div>
+    </div>
+  </section>
+  {ganadores.length > 0 && (
+    <section class="seccion alt">
+      <div class="contenedor">
+        <span class="kicker">Resultados de esta válida</span>
+        <h2>Podios por categoría</h2>
+        <p class="muted">Puntos obtenidos en esta válida. La tabla acumulada del campeonato está en <a class="oro" href="/resultados/">Resultados</a>.</p>
+        <div class="grid g3" style="margin-top:1.5rem">{ganadores.map((c) => <Podio c={c} />)}</div>
+      </div>
+    </section>
+  )}
+  <CTA />
+</Base>

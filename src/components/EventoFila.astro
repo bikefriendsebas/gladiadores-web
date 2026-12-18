@@ -1,0 +1,18 @@
+---
+import type { Evento } from '../data/site';
+import { estado, fechaCorta } from '../lib/util';
+interface Props { e: Evento }
+const { e } = Astro.props;
+const f = fechaCorta(e);
+const st = estado(e);
+const etiqueta = { proximo: 'Próximo', finalizado: 'Finalizado', 'por-definir': 'Por definir' }[st];
+---
+<a class="evento" href={`/eventos/${e.slug}/`}>
+  <div class="fecha"><b>{f.dia}</b><span>{f.mes}</span></div>
+  <div>
+    <span class="chip serie">{e.serie}</span>
+    <h3>{e.titulo}</h3>
+    <div class="lugar">{e.lugar} · {e.fechaTexto}</div>
+  </div>
+  <span class={`chip estado ${st}`}>{etiqueta}</span>
+</a>

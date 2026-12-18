@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import Redes from '../components/Redes.astro';
+import { site } from '../data/site';
+---
+<Base titulo="Contacto" descripcion="Contacta a Gladiadores por WhatsApp, teléfono o correo.">
+  <section class="page-head">
+    <div class="contenedor">
+      <span class="kicker">Contacto</span>
+      <h1>Hablemos</h1>
+      <p class="lead">Inscripciones, patrocinio, prensa o dudas sobre la próxima válida.</p>
+    </div>
+  </section>
+  <section class="seccion" style="padding-top:3rem">
+    <div class="contenedor grid g3">
+      <a class="podio-card" href={site.whatsapp} target="_blank" rel="noopener" style="text-decoration:none"><span class="kicker">Lo más rápido</span><h3>WhatsApp</h3><p class="muted">Respuesta directa del equipo.</p></a>
+      <a class="podio-card" href={`tel:${site.telefonoLink}`} style="text-decoration:none"><span class="kicker">Teléfono</span><h3>{site.telefono}</h3></a>
+      <a class="podio-card" href={`mailto:${site.email}`} style="text-decoration:none"><span class="kicker">Correo</span><h3 style="font-size:1.05rem;word-break:break-all">{site.email}</h3></a>
+    </div>
+    <div class="contenedor" style="margin-top:2rem"><Redes /></div>
+  </section>
+</Base>

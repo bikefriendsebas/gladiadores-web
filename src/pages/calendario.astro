@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import EventoFila from '../components/EventoFila.astro';
+import CTA from '../components/CTA.astro';
+import { site } from '../data/site';
+import { eventosOrdenados, proximoEvento } from '../lib/util';
+const evs = eventosOrdenados();
+const prox = proximoEvento();
+---
+<Base titulo="Calendario y eventos" descripcion="Fechas y sedes de las válidas de Gladiadores Off-Road, GOR Enduro y Gladiadores On-Road.">
+  <section class="page-head">
+    <div class="contenedor">
+      <span class="kicker">Calendario</span>
+      <h1>Eventos y válidas</h1>
+      <p class="lead">Todas las fechas de la temporada. Entra a cada evento para ver sede, reglamento, inscripciones y resultados.</p>
+    </div>
+  </section>
+  <section class="seccion" style="padding-top:3rem">
+    <div class="contenedor">
+      {!prox && <p class="aviso" style="margin-bottom:1.5rem">La temporada 2026 terminó. El calendario 2027 se publicará aquí y en nuestras redes muy pronto.</p>}
+      <h2>Temporada 2026</h2>
+      <div class="grid">{evs.map((e) => <EventoFila e={e} />)}</div>
+    </div>
+  </section>
+  <section class="seccion alt" id="inscripciones">
+    <div class="contenedor split">
+      <div>
+        <span class="kicker">Inscripciones</span>
+        <h2>¿Cómo me inscribo?</h2>
+        <p class="lead">Las inscripciones de pilotos y espectadores se hacen en BICIQ y se abren semanas antes de cada válida. Te avisamos por redes y por la app Sportity.</p>
+        <div class="btns">
+          <a class="btn btn-oro" href={site.inscripcionesBiciq} target="_blank" rel="noopener">Ir a BICIQ</a>
+          <a class="btn btn-linea" href="/reglamento/">Reglamento y categorías</a>
+        </div>
+      </div>
+      <img src="/img/fotos/gor-0599.webp" alt="Piloto en pista de tierra" style="border-radius:var(--radio);aspect-ratio:4/3;object-fit:cover" loading="lazy" />
+    </div>
+  </section>
+  <CTA />
+</Base>

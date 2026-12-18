@@ -1,0 +1,132 @@
+---
+import Base from '../layouts/Base.astro';
+import EventoFila from '../components/EventoFila.astro';
+import Podio from '../components/Podio.astro';
+import CTA from '../components/CTA.astro';
+import { site, cifras, modalidades, patrocinadores, galeria, quienesSomos } from '../data/site';
+import { eventosOrdenados, proximoEvento, campeonato, modalidadesOrden, slugify } from '../lib/util';
+
+const prox = proximoEvento();
+const evs = eventosOrdenados();
+const { categorias } = campeonato();
+// La categoría con más pilotos con puntos de cada modalidad, para el resumen de la portada.
+const destacadas = modalidadesOrden
+  .map((m) => categorias.filter((c) => c.modalidad === m).sort((a, b) => b.filas.length - a.filas.length)[0])
+  .filter(Boolean);
+---
+<Base>
+  <section class="hero">
+    <img class="hero-fondo" src="/img/fotos/gor-1095.webp" alt="Piloto saltando en una válida de Gladiadores Off-Road" fetchpriority="high" />
+    <div class="contenedor">
+      <span class="kicker">Campeonato de motociclismo · Colombia</span>
+      <h1>Gladiadores<span>Off-Road</span></h1>
+      <p class="lead">{site.lema}. Hecho por y para los pilotos del día a día: desde el que empieza hasta el profesional, en la misma pista.</p>
+      <div class="btns">
+        <a class="btn btn-oro" href="/calendario/">Calendario</a>
+        <a class="btn btn-linea" href="/resultados/">Resultados 2026</a>
+      </div>
+      {prox ? (
+        <a class="proximo" href={`/eventos/${prox.slug}/`} style="text-decoration:none">
+          <span class="chip proximo">Próxima válida</span>
+          <div><b style="font-family:var(--titulo);font-size:1.4rem;text-transform:uppercase">{prox.titulo}</b><div class="muted">{prox.lugar} · {prox.fechaTexto}</div></div>
+          <span class="btn btn-oro" style="padding:.5rem 1.1rem">Ver</span>
+        </a>
+      ) : (
+        <div class="proximo">
+          <span class="chip proximo">Temporada 2027</span>
+          <div><b style="font-family:var(--titulo);font-size:1.4rem;text-transform:uppercase">Calendario 2027 muy pronto</b><div class="muted">Síguenos en redes para enterarte primero de las fechas.</div></div>
+          <a class="btn btn-oro" style="padding:.5rem 1.1rem" href={site.redes.instagram} target="_blank" rel="noopener">Seguir</a>
+        </div>
+      )}
+    </div>
+  </section>
+
+  <section class="seccion" id="que-es">
+    <div class="contenedor">
+      <div class="split">
+        <div>
+          <span class="kicker">Qué es Gladiadores</span>
+          <h2>Barro, velocidad y comunidad en una sola pista</h2>
+          <p class="lead">Gladiadores es un campeonato nacional por válidas donde pilotos aficionados y profesionales comparten pista. Doble propósito, enduro, niños en moto y pushbikes: cada modalidad con sus categorías, su podio y su campeón al final del año.</p>
+          <p class="muted">Cada válida es un fin de semana de carreras, marcas, familias y espectadores. Tú pones la moto y las ganas; nosotros el recorrido, el cronometraje y la fiesta.</p>
+        </div>
+        <img src="/img/fotos/gor-1910.webp" alt="Piloto de doble propósito en curva de tierra" style="border-radius:var(--radio);aspect-ratio:4/3;object-fit:cover" loading="lazy" />
+      </div>
+      <div class="cifras" style="margin-top:3rem">
+        {cifras.map((c) => <div class="cifra"><b>{c.valor}</b><span>{c.texto}</span></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion alt" id="modalidades">
+    <div class="contenedor">
+      <span class="kicker">Modalidades</span>
+      <h2>Hay una categoría para ti</h2>
+      <div class="grid g4" style="margin-top:2rem">
+        {modalidades.map((m) => (
+          <a class="mod" href={`/resultados/#${m.slug}`}>
+            <img src={m.foto} alt={m.nombre} loading="lazy" />
+            <div><h3>{m.nombre}</h3><p>{m.texto}</p></div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="calendario">
+    <div class="contenedor">
+      <div style="display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:2rem">
+        <div><span class="kicker">Calendario y eventos</span><h2 style="margin:0">Temporada 2026</h2></div>
+        <a class="btn btn-linea" href="/calendario/">Calendario completo</a>
+      </div>
+      <div class="grid">{evs.map((e) => <EventoFila e={e} />)}</div>
+    </div>
+  </section>
+
+  <section class="seccion alt" id="resultados">
+    <div class="contenedor">
+      <div style="display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:2rem">
+        <div><span class="kicker">Resultados</span><h2 style="margin:0">Campeones 2026</h2></div>
+        <a class="btn btn-oro" href="/resultados/">Todas las categorías</a>
+      </div>
+      <div class="grid g4">{destacadas.map((c) => <Podio c={c} />)}</div>
+    </div>
+  </section>
+
+  <section class="seccion" id="quienes-somos">
+    <div class="contenedor split">
+      <div>
+        <span class="kicker">Quiénes somos</span>
+        <h2>{quienesSomos.titulo}</h2>
+        <p class="lead">{quienesSomos.parrafos[0]}</p>
+        <a class="btn btn-linea" href="/quienes-somos/">Nuestra historia</a>
+      </div>
+      <img src="/img/fotos/gor-1811.webp" alt="Podio de Gladiadores" style="border-radius:var(--radio);aspect-ratio:4/3;object-fit:cover" loading="lazy" />
+    </div>
+  </section>
+
+  <section class="seccion alt" id="patrocinadores">
+    <div class="contenedor">
+      <div style="display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:2.2rem">
+        <div><span class="kicker">Patrocinadores</span><h2 style="margin:0">Marcas que corren con nosotros</h2></div>
+        <a class="btn btn-linea" href="/patrocinadores/">Ver todas</a>
+      </div>
+    </div>
+    <div class="cinta">
+      <div class="cinta-track">
+        {[...patrocinadores, ...patrocinadores].map((p) => <img src={p.logo} alt={p.nombre} loading="lazy" />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" style="padding-bottom:0">
+    <div class="contenedor">
+      <span class="kicker">Galería</span>
+      <h2>Así se vive</h2>
+      <div class="tira" style="margin-top:1.5rem">{galeria.slice(0, 8).map((g) => <img src={g} alt="Foto de una válida de Gladiadores" loading="lazy" />)}</div>
+      <p style="margin-top:1rem"><a href="/galeria/" class="oro">Ver más fotos →</a></p>
+    </div>
+  </section>
+
+  <CTA />
+</Base>

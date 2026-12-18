@@ -1,0 +1,25 @@
+# Redirecciones 301 desde las URLs del WordPress anterior (ver mapa-urls-301.csv)
+/inicio/                                  /                                      301
+/home/                                    /                                      301
+/competencias/                            /calendario/                           301
+/competencias                             /calendario/                           301
+/inscripciones/                           /calendario/#inscripciones             301
+/inscripciones-gladiadores-off-road/      /calendario/#inscripciones             301
+/inscripciones-gladiadores-on-road/       /calendario/#inscripciones             301
+/events/*                                 /calendario/                           301
+/event/*                                  /calendario/                           301
+/service/primera-valida-2025/             /eventos/gor-2026-valida-1-mondonedo/  301
+/service/2da-valida-gor-2025/             /eventos/gor-2026-valida-2-girardot/   301
+/service/3era-offroad-nov22y23/           /eventos/gor-2026-valida-3-santa-fe/   301
+/service/*                                /calendario/                           301
+/gladiadores-off-road-enduro-2/           /eventos/gor-enduro-2026-los-laches/   301
+/clasificacion-sportity/                  /resultados/                           301
+/clasificacion/                           /resultados/                           301
+/organizadores/                           /quienes-somos/                        301
+/pilotos/                                 /quienes-somos/                        301
+/wp-content/uploads/2026/03/Reglamento-GOR-2026-v1.pdf            /docs/reglamento-gor-2026-v1.pdf                    301
+/wp-content/uploads/2026/04/REGLAMENTO-PARTICULAR-GOREND261.pdf   /docs/reglamento-particular-gor-enduro-2026.pdf     301
+/wp-content/uploads/2026/04/Categorias-GOREND.png                 /docs/categorias-gor-enduro-2026.png                301
+/wp-admin/*                               /                                      301
+/wp-login.php                             /                                      301
+/feed/*                                   /                                      301

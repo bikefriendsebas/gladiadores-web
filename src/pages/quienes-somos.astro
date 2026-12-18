@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import CTA from '../components/CTA.astro';
+import { quienesSomos, cifras, pilotosDestacados } from '../data/site';
+---
+<Base titulo="Quiénes somos" descripcion="Bikefriend Colombia, los organizadores de Gladiadores: la historia del evento de doble propósito más grande de Latinoamérica.">
+  <section class="page-head foto">
+    <img src="/img/fotos/gor-1811.webp" alt="" />
+    <div class="contenedor">
+      <span class="kicker">Quiénes somos</span>
+      <h1>{quienesSomos.titulo}</h1>
+    </div>
+  </section>
+  <section class="seccion">
+    <div class="contenedor split" style="align-items:start">
+      <div>{quienesSomos.parrafos.map((p, i) => <p class={i === 0 ? 'lead' : ''}>{p}</p>)}</div>
+      <div>
+        <img src={quienesSomos.logo} alt="Bikefriend" style="max-width:220px;margin:0 auto 2rem" />
+        <div class="cifras" style="grid-template-columns:repeat(2,1fr)">{cifras.map((c) => <div class="cifra"><b>{c.valor}</b><span>{c.texto}</span></div>)}</div>
+      </div>
+    </div>
+  </section>
+  <section class="seccion alt">
+    <div class="contenedor">
+      <span class="kicker">Han corrido con nosotros</span>
+      <h2>Pilotos destacados</h2>
+      <div class="grid g4" style="margin-top:1.5rem">{pilotosDestacados.map((p) => <div class="piloto"><img src={p.foto} alt={p.nombre} loading="lazy" /><h4>{p.nombre}</h4></div>)}</div>
+    </div>
+  </section>
+  <CTA />
+</Base>

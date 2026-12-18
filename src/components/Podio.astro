@@ -1,0 +1,14 @@
+---
+import type { Categoria } from '../lib/util';
+interface Props { c: Categoria; n?: number }
+const { c, n = 3 } = Astro.props;
+---
+<div class="podio-card">
+  <span class="kicker">{c.modalidad}</span>
+  <h3>{c.categoria}</h3>
+  <ol>
+    {c.filas.slice(0, n).map((f) => (
+      <li><span class={`pos pos-${f.pos}`}>{f.pos}</span><span>{f.piloto}{f.numero && <span class="muted"> · #{f.numero}</span>}</span><span class="pts">{f.total}</span></li>
+    ))}
+  </ol>
+</div>

@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import CTA from '../components/CTA.astro';
+import { faq, site } from '../data/site';
+---
+<Base titulo="Reglamento y preguntas frecuentes" descripcion="Reglamento oficial de Gladiadores Off-Road 2026, categorías y preguntas frecuentes.">
+  <section class="page-head">
+    <div class="contenedor">
+      <span class="kicker">Reglamento</span>
+      <h1>Reglas y preguntas</h1>
+    </div>
+  </section>
+  <section class="seccion" style="padding-top:3rem">
+    <div class="contenedor split" style="align-items:start">
+      <div class="docs">
+        <h2>Documentos</h2>
+        <a href="/docs/reglamento-gor-2026-v1.pdf" target="_blank" rel="noopener"><span>Reglamento GOR 2026</span><span class="oro">PDF ↓</span></a>
+        <a href="/docs/reglamento-particular-gor-enduro-2026.pdf" target="_blank" rel="noopener"><span>Reglamento particular GOR Enduro 2026</span><span class="oro">PDF ↓</span></a>
+        <a href="/docs/categorias-gor-enduro-2026.png" target="_blank" rel="noopener"><span>Categorías GOR Enduro</span><span class="oro">Ver ↗</span></a>
+        <a href={site.sportity} target="_blank" rel="noopener"><span>Horarios y avisos en Sportity</span><span class="oro">App ↗</span></a>
+      </div>
+      <div class="faq">
+        <h2>Preguntas frecuentes</h2>
+        {faq.map((f) => <details><summary>{f.p}</summary><p>{f.r}</p></details>)}
+      </div>
+    </div>
+  </section>
+  <CTA />
+</Base>

@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { galeria, site } from '../data/site';
+---
+<Base titulo="Galería" descripcion="Fotos de las válidas de Gladiadores Off-Road.">
+  <section class="page-head">
+    <div class="contenedor">
+      <span class="kicker">Galería</span>
+      <h1>Así se vive Gladiadores</h1>
+      <p class="lead">Más fotos y video de cada válida en <a class="oro" href={site.redes.instagram} target="_blank" rel="noopener">Instagram</a> y <a class="oro" href={site.redes.youtube} target="_blank" rel="noopener">YouTube</a>.</p>
+    </div>
+  </section>
+  <section class="seccion" style="padding-top:3rem">
+    <div class="contenedor galeria">{galeria.map((g) => <img src={g} alt="Foto de una válida de Gladiadores" loading="lazy" />)}</div>
+  </section>
+</Base>

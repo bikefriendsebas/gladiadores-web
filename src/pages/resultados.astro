@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import { campeonato, modalidadesOrden, slugify } from '../lib/util';
+const { categorias, actualizado } = campeonato();
+const porMod = modalidadesOrden.map((m) => ({ m, slug: slugify(m), cats: categorias.filter((c) => c.modalidad === m) })).filter((x) => x.cats.length);
+const otras = categorias.filter((c) => !modalidadesOrden.includes(c.modalidad));
+if (otras.length) porMod.push({ m: 'Otras', slug: 'otras', cats: otras });
+---
+<Base titulo="Resultados y campeonato 2026" descripcion="Tabla del campeonato Gladiadores Off-Road 2026 por categoría: doble propósito, enduro, niños en moto y pushbikes.">
+  <section class="page-head">
+    <div class="contenedor">
+      <span class="kicker">Resultados</span>
+      <h1>Campeonato 2026</h1>
+      <p class="lead">Puntos por válida y total acumulado de cada categoría. Desempate: total, luego puntos de la 3.ª, 2.ª y 1.ª válida, y por último victorias de emperador.</p>
+      <p class="muted" style="font-size:.9rem">Datos del sistema de cronometraje de Gladiadores · corte {actualizado}.</p>
+    </div>
+  </section>
+  <section class="seccion" style="padding-top:2.5rem">
+    <div class="contenedor">
+      <div class="filtros" role="group" aria-label="Filtrar por modalidad">
+        <button type="button" data-mod="todas" aria-pressed="true">Todas</button>
+        {porMod.map((x) => <button type="button" data-mod={x.slug} aria-pressed="false">{x.m}</button>)}
+        <input class="buscar" type="search" id="buscar" placeholder="Buscar piloto o número…" aria-label="Buscar piloto" />
+      </div>
+      {porMod.map((x) => (
+        <div class="bloque" data-mod={x.slug} id={x.slug}>
+          <h2 style="margin-top:2rem">{x.m}</h2>
+          {x.cats.map((c, i) => (
+            <details class="cat" open={i === 0}>
+              <summary>{c.categoria}<small>{c.filas.length} {c.filas.length === 1 ? "piloto" : "pilotos"} · líder: {c.filas[0]?.piloto}</small></summary>
+              <div class="tabla-wrap">
+                <table>
+                  <thead><tr><th>Pos</th><th>Piloto</th><th>#</th><th>Moto</th><th class="num">V1</th><th class="num">V2</th><th class="num">V3</th><th class="num">Total</th></tr></thead>
+                  <tbody>
+                    {c.filas.map((f) => (
+                      <tr class={f.pos <= 3 ? 'top' : ''} data-q={`${f.piloto} ${f.numero ?? ''}`.toLowerCase()}>
+                        <td><span class={`pos pos-${f.pos}`}>{f.pos}</span></td><td>{f.piloto}</td><td>{f.numero ?? '–'}</td><td>{f.marca ?? '–'}</td>
+                        <td class="num">{f.v1 || '–'}</td><td class="num">{f.v2 || '–'}</td><td class="num">{f.v3 || '–'}</td><td class="num"><b>{f.total}</b></td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </details>
+          ))}
+        </div>
+      ))}
+    </div>
+  </section>
+  <script>
+    const botones = document.querySelectorAll<HTMLButtonElement>('.filtros button');
+    const bloques = document.querySelectorAll<HTMLElement>('.bloque');
+    function filtrar(mod: string) {
+      botones.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.mod === mod)));
+      bloques.forEach((bl) => (bl.hidden = mod !== 'todas' && bl.dataset.mod !== mod));
+    }
+    botones.forEach((b) => b.addEventListener('click', () => filtrar(b.dataset.mod!)));
+    const h = location.hash.slice(1);
+    if (h && document.querySelector(`.bloque[data-mod="${h}"]`)) filtrar(h);
+    const q = document.getElementById('buscar') as HTMLInputElement;
+    q.addEventListener('input', () => {
+      const t = q.value.trim().toLowerCase();
+      document.querySelectorAll<HTMLDetailsElement>('details.cat').forEach((d) => {
+        let hay = false;
+        d.querySelectorAll<HTMLTableRowElement>('tbody tr').forEach((r) => {
+          const ok = !t || r.dataset.q!.includes(t);
+          r.hidden = !ok; if (ok) hay = true;
+        });
+        d.hidden = !hay;
+        if (t && hay) d.open = true;
+      });
+    });
+  </script>
+</Base>
