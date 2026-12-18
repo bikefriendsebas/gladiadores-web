@@ -19,3 +19,5 @@ Lo normal es editar desde el panel: entra a https://app.pagescms.org con la cuen
 npm install
 npm run dev
 ```
+
+Publicación: Netlify (proyecto gladiadores-prueba) construye cada cambio en `main`.
