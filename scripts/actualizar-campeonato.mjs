@@ -1,6 +1,6 @@
 // Descarga la tabla del campeonato desde Supabase y la guarda como foto en src/data/campeonato-2026.json.
 // Se ejecuta a mano desde GitHub → Actions → "Actualizar campeonato desde Supabase".
-// Desempate igual que la app de escritorio (compararCampeonato): total (V1+V2+V3+ajuste), V3, V2, V1, victorias de emperador.
+// Orden: total; si hay empate, mejor ubicado en la última válida (V3, luego V2, V1). Medallas: ver src/lib/util.ts.
 import fs from 'node:fs';
 
 const URL_SB = process.env.SUPABASE_URL;
@@ -43,7 +43,7 @@ for (const f of camp) {
 }
 const salida = [...porCat.values()].filter((c) => c.pilotos.length).sort((a, b) => a.id - b.id);
 for (const c of salida) {
-  c.pilotos.sort((a, b) => b.total - a.total || b.v3 - a.v3 || b.v2 - a.v2 || b.v1 - a.v1 || b.emp - a.emp);
+  c.pilotos.sort((a, b) => b.total - a.total || b.v3 - a.v3 || b.v2 - a.v2 || b.v1 - a.v1);
   c.pilotos.forEach((p, i) => (p.pos = i + 1));
 }
 fs.writeFileSync(SALIDA, JSON.stringify({ temporada: TEMPORADA, fuente: 'Supabase · tabla campeonato', actualizado: actualizado.slice(0, 10), categorias: salida }, null, 1));

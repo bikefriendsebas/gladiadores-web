@@ -15,7 +15,7 @@ const v = e.validaCampeonato;
 // Ganador de cada categoría en esa válida (más puntos en esa válida).
 const ganadores = v ? categorias.map((c) => {
   const key = (`v${v}`) as 'v1' | 'v2' | 'v3';
-  const filas = [...c.filas].filter((f) => f[key] > 0).sort((a, b) => b[key] - a[key]).map((f, i) => ({ ...f, pos: i + 1, total: f[key] }));
+  const filas = [...c.filas].filter((f) => f[key] > 0).sort((a, b) => b[key] - a[key]).map((f, i) => ({ ...f, pos: i + 1, total: f[key], medalla: undefined }));
   return { ...c, filas };
 }).filter((c) => c.filas.length > 0) : [];
 const ld = {

@@ -11,7 +11,8 @@ if (otras.length) porMod.push({ m: 'Otras', slug: 'otras', cats: otras });
     <div class="contenedor">
       <span class="kicker">Resultados</span>
       <h1>Campeonato 2026</h1>
-      <p class="lead">Puntos por válida y total acumulado de cada categoría. Desempate: total, luego puntos de la 3.ª, 2.ª y 1.ª válida, y por último victorias de emperador.</p>
+      <p class="lead">Puntos por válida y total acumulado de cada categoría. Si hay empate en puntos, gana quien quedó mejor ubicado en la última válida.</p>
+      <p class="muted" style="font-size:.9rem">Oro, plata y bronce: solo para pilotos que corrieron al menos 2 de las 3 válidas, una de ellas la final. Si un piloto no cumple, conserva su puesto en la tabla y la medalla pasa al siguiente (marcado con *).</p>
       <p class="muted" style="font-size:.9rem">Datos del sistema de cronometraje de Gladiadores · corte {actualizado}.</p>
     </div>
   </section>
@@ -27,14 +28,14 @@ if (otras.length) porMod.push({ m: 'Otras', slug: 'otras', cats: otras });
           <h2 style="margin-top:2rem">{x.m}</h2>
           {x.cats.map((c, i) => (
             <details class="cat" open={i === 0}>
-              <summary>{c.categoria}<small>{c.filas.length} {c.filas.length === 1 ? "piloto" : "pilotos"} · líder: {c.filas[0]?.piloto}</small></summary>
+              <summary>{c.categoria}<small>{c.filas.length} {c.filas.length === 1 ? "piloto" : "pilotos"} · campeón: {c.filas.find((f) => f.medalla === 1)?.piloto ?? '—'}</small></summary>
               <div class="tabla-wrap">
                 <table>
                   <thead><tr><th>Pos</th><th>Piloto</th><th>#</th><th>Moto</th><th class="num">V1</th><th class="num">V2</th><th class="num">V3</th><th class="num">Total</th></tr></thead>
                   <tbody>
                     {c.filas.map((f) => (
-                      <tr class={f.pos <= 3 ? 'top' : ''} data-q={`${f.piloto} ${f.numero ?? ''}`.toLowerCase()}>
-                        <td><span class={`pos pos-${f.pos}`}>{f.pos}</span></td><td>{f.piloto}</td><td>{f.numero ?? '–'}</td><td>{f.marca ?? '–'}</td>
+                      <tr class={f.medalla ? 'top' : ''} data-q={`${f.piloto} ${f.numero ?? ''}`.toLowerCase()}>
+                        <td><span class={`pos ${f.medalla ? `pos-${f.medalla}` : ''}`}>{f.pos}</span></td><td>{f.piloto}{!f.elegible && f.pos <= 3 && <span class="muted" title={`Corrió ${f.corridas} de 3 válidas${f.v3 ? '' : ', sin la final'}`}> *</span>}</td><td>{f.numero ?? '–'}</td><td>{f.marca ?? '–'}</td>
                         <td class="num">{f.v1 || '–'}</td><td class="num">{f.v2 || '–'}</td><td class="num">{f.v3 || '–'}</td><td class="num"><b>{f.total}</b></td>
                       </tr>
                     ))}

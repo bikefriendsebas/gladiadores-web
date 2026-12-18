@@ -1,14 +1,29 @@
 ---
 import type { Categoria } from '../lib/util';
+// Si las filas traen medalla (campeonato), se muestran los medallistas con su puesto en la tabla.
+// Si no (podio de una válida), se muestran los primeros n.
 interface Props { c: Categoria; n?: number }
 const { c, n = 3 } = Astro.props;
+const conMedalla = c.filas.filter((f) => f.medalla).sort((a, b) => a.medalla! - b.medalla!);
+const filas = conMedalla.length ? conMedalla : c.filas.slice(0, n);
+const etiqueta = { 1: 'Campeón', 2: 'Subcampeón', 3: 'Tercero' } as const;
 ---
 <div class="podio-card">
   <span class="kicker">{c.modalidad}</span>
   <h3>{c.categoria}</h3>
   <ol>
-    {c.filas.slice(0, n).map((f) => (
-      <li><span class={`pos pos-${f.pos}`}>{f.pos}</span><span>{f.piloto}{f.numero && <span class="muted"> · #{f.numero}</span>}</span><span class="pts">{f.total}</span></li>
-    ))}
+    {filas.map((f) => {
+      const m = f.medalla ?? f.pos;
+      return (
+        <li>
+          <span class={`pos pos-${m}`}>{m}</span>
+          <span>{f.piloto}{f.numero && <span class="muted"> · #{f.numero}</span>}
+            {f.medalla && f.medalla !== f.pos && <span class="muted" style="font-size:.8rem"> · {f.pos}.º en la tabla</span>}
+          </span>
+          <span class="pts">{f.total}</span>
+        </li>
+      );
+    })}
   </ol>
+  {conMedalla.length > 0 && conMedalla.length < 3 && <p class="muted" style="font-size:.8rem;margin:.6rem 0 0">Solo {conMedalla.length} {conMedalla.length === 1 ? 'piloto cumplió' : 'pilotos cumplieron'} los requisitos de podio.</p>}
 </div>
