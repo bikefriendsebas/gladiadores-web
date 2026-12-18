@@ -1,6 +1,14 @@
 media:
-  input: public/img
-  output: /img
+  - name: imagenes
+    label: Imágenes
+    input: public/img
+    output: /img
+    extensions: [png, jpg, jpeg, webp, gif, svg]
+  - name: documentos
+    label: Documentos
+    input: public/docs
+    output: /docs
+    extensions: [pdf, png, jpg, jpeg, webp]
 
 content:
   - name: eventos
@@ -12,7 +20,7 @@ content:
       - name: eventos
         label: Eventos
         type: object
-        list: true
+        list: { collapsible: { summary: '{fields.titulo}' } }
         fields:
           - { name: titulo, label: Título, type: string, required: true }
           - name: slug
@@ -42,10 +50,10 @@ content:
           - name: documentos
             label: Documentos
             type: object
-            list: true
+            list: { collapsible: { summary: '{fields.titulo}' } }
             fields:
               - { name: titulo, label: Nombre, type: string }
-              - { name: url, label: Archivo, type: file, options: { input: public/docs, output: /docs } }
+              - { name: url, label: Archivo, type: file, options: { media: documentos } }
 
   - name: patrocinadores
     label: Patrocinadores
@@ -56,7 +64,7 @@ content:
       - name: patrocinadores
         label: Patrocinadores
         type: object
-        list: true
+        list: { collapsible: { summary: '{fields.nombre}' } }
         fields:
           - { name: nombre, label: Marca, type: string, required: true }
           - { name: logo, label: Logo, type: image, description: "PNG o WEBP con fondo transparente, versión clara (el sitio es oscuro)." }
@@ -78,7 +86,7 @@ content:
       - name: modalidades
         label: Modalidades
         type: object
-        list: true
+        list: { collapsible: { summary: '{fields.nombre}' } }
         fields:
           - { name: nombre, label: Nombre, type: string }
           - { name: slug, label: Identificador, type: string, description: "No cambiar: enlaza con la sección de resultados." }
@@ -97,7 +105,7 @@ content:
       - name: pilotosDestacados
         label: Pilotos destacados
         type: object
-        list: true
+        list: { collapsible: { summary: '{fields.nombre}' } }
         fields:
           - { name: nombre, label: Nombre, type: string }
           - { name: foto, label: Foto, type: image }
@@ -127,14 +135,14 @@ content:
       - name: cifras
         label: Cifras
         type: object
-        list: true
+        list: { collapsible: { summary: '{fields.valor} {fields.texto}' } }
         fields:
           - { name: valor, label: Valor, type: string }
           - { name: texto, label: Texto, type: string }
       - name: faq
         label: Preguntas frecuentes
         type: object
-        list: true
+        list: { collapsible: { summary: '{fields.p}' } }
         fields:
           - { name: p, label: Pregunta, type: string }
           - { name: r, label: Respuesta, type: text }
