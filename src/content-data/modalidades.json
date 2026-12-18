@@ -1,0 +1,28 @@
+{
+  "modalidades": [
+    {
+      "slug": "doble-proposito",
+      "nombre": "Doble Propósito",
+      "texto": "Motos de calle y trocha en pistas mixtas. La modalidad que hizo grande a Gladiadores, con categorías por cilindrada y nivel.",
+      "foto": "/img/fotos/gor-1910.webp"
+    },
+    {
+      "slug": "enduro",
+      "nombre": "Enduro",
+      "texto": "Pruebas especiales cronometradas en barro, bosque y piedra para motos de enduro.",
+      "foto": "/img/fotos/gor-0419.webp"
+    },
+    {
+      "slug": "ninos-en-moto",
+      "nombre": "Niños en Moto",
+      "texto": "Categorías por edad y motor (2T y 4T) para la nueva generación de pilotos.",
+      "foto": "/img/fotos/gor-1131.webp"
+    },
+    {
+      "slug": "pushbikes",
+      "nombre": "Pushbikes",
+      "texto": "Los más pequeños, en bicicletas de balance, con su propio podio.",
+      "foto": "/img/fotos/gor-0117.webp"
+    }
+  ]
+}

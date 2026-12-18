@@ -1,0 +1,39 @@
+{
+  "titulo": "Bikefriend, los organizadores",
+  "logo": "/img/marca/LogoBF-final-blanco.png",
+  "parrafos": [
+    "Bikefriend nace del sueño compartido de dos hermanos apasionados por el motociclismo, en especial por el enduro. Lo que empezó como un hobby se volvió una comunidad de amantes de las motos, impulsada por paseos, recorridos y eventos para unir al gremio endurero del país.",
+    "En 2018 el proyecto se formaliza como empresa con un objetivo claro: llevar el motociclismo a otro nivel, con cursos, paseos, experiencias off-road y contenido para miles de moteros.",
+    "Gladiadores es el hito que marcó un antes y un después: desde 2020, 29 eventos entre Off-Road, On-Road, Enduro, Adventure y Motocross, más de 10.600 pilotos y más de 114.000 espectadores. Hoy Bikefriend también produce eventos para las grandes marcas del sector como agencia BTL."
+  ],
+  "pilotosDestacados": [
+    {
+      "nombre": "Tatán Mejía",
+      "foto": "/img/marca/piloto-tatan1.webp"
+    },
+    {
+      "nombre": "Charly Sinewan",
+      "foto": "/img/marca/piloto-CharlieS.webp"
+    },
+    {
+      "nombre": "Tomás Puerta",
+      "foto": "/img/marca/piloto-tomaspuerta.webp"
+    },
+    {
+      "nombre": "Daniel Palacio",
+      "foto": "/img/marca/piloto-DanielPalacio2.webp"
+    },
+    {
+      "nombre": "Sebastián Vélez",
+      "foto": "/img/marca/piloto-SebastianVelez.webp"
+    },
+    {
+      "nombre": "Daniel López",
+      "foto": "/img/marca/piloto-DANIELLOPEZ.webp"
+    },
+    {
+      "nombre": "Pacho Álvarez",
+      "foto": "/img/marca/piloto-Pachoalvarez.webp"
+    }
+  ]
+}

@@ -3,7 +3,9 @@
 Sitio estático en [Astro](https://astro.build) para gladiadores.com.co. Netlify lo construye y publica solo con cada cambio en `main`.
 
 ## Dónde se edita cada cosa
-- `src/data/site.ts`: contacto, redes, cifras, modalidades, eventos del calendario, patrocinadores, preguntas frecuentes y galería.
+Lo normal es editar desde el panel: entra a https://app.pagescms.org con la cuenta de GitHub y abre este repositorio. La configuración del panel está en `.pages.yml`.
+
+- `src/content-data/*.json`: eventos, patrocinadores, galería, modalidades, quiénes somos, contacto, cifras y preguntas frecuentes (lo que edita el panel).
 - `src/data/campeonato-2026.json`: tabla del campeonato (exportada de Supabase "Gladiadores Off-Road").
 - `public/img/`: fotos y logos. `public/docs/`: reglamentos y PDFs.
 - `public/_redirects`: redirecciones 301 desde las URLs del WordPress anterior.

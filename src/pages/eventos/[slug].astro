@@ -52,7 +52,7 @@ const ld = {
       </div>
       <div class="docs">
         <h3>Documentos</h3>
-        {(e.documentos ?? [{ titulo: 'Reglamento GOR 2026', url: '/docs/reglamento-gor-2026-v1.pdf' }]).map((d) => (
+        {(e.documentos?.length ? e.documentos : [{ titulo: 'Reglamento GOR 2026', url: '/docs/reglamento-gor-2026-v1.pdf' }]).map((d) => (
           <a href={d.url} target="_blank" rel="noopener"><span>{d.titulo}</span><span class="oro">Descargar ↓</span></a>
         ))}
       </div>

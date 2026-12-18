@@ -1,0 +1,140 @@
+media:
+  input: public/img
+  output: /img
+
+content:
+  - name: eventos
+    label: Eventos y calendario
+    type: file
+    path: src/content-data/eventos.json
+    format: json
+    fields:
+      - name: eventos
+        label: Eventos
+        type: object
+        list: true
+        fields:
+          - { name: titulo, label: Título, type: string, required: true }
+          - name: slug
+            label: Dirección (slug)
+            type: string
+            required: true
+            description: "Parte final de la URL, sin espacios ni tildes. Ej: gor-2027-valida-1-mondonedo. No la cambies en eventos ya publicados."
+          - name: serie
+            label: Serie
+            type: select
+            options:
+              values: [GOR Off-Road, GOR Enduro, GON On-Road, Gladiadores Adventure, Gladiadores Motocross]
+          - { name: inicio, label: Fecha de inicio, type: date, description: "Vacía = fecha por definir." }
+          - { name: fin, label: Fecha de fin, type: date, description: "Solo si dura más de un día." }
+          - { name: fechaTexto, label: Fecha como se muestra, type: string, description: "Ej: 14 y 15 de marzo de 2027" }
+          - { name: lugar, label: Lugar, type: string }
+          - { name: resumen, label: Resumen, type: text }
+          - { name: foto, label: Foto principal, type: image }
+          - { name: inscripcion, label: Enlace de inscripción (BICIQ), type: string }
+          - name: validaCampeonato
+            label: Válida del campeonato
+            type: select
+            description: "Si es 1, 2 o 3, la página del evento muestra los podios de esa válida."
+            options:
+              values: ['1', '2', '3']
+          - { name: nota, label: Aviso destacado, type: text }
+          - name: documentos
+            label: Documentos
+            type: object
+            list: true
+            fields:
+              - { name: titulo, label: Nombre, type: string }
+              - { name: url, label: Archivo, type: file, options: { input: public/docs, output: /docs } }
+
+  - name: patrocinadores
+    label: Patrocinadores
+    type: file
+    path: src/content-data/patrocinadores.json
+    format: json
+    fields:
+      - name: patrocinadores
+        label: Patrocinadores
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: Marca, type: string, required: true }
+          - { name: logo, label: Logo, type: image, description: "PNG o WEBP con fondo transparente, versión clara (el sitio es oscuro)." }
+
+  - name: galeria
+    label: Galería
+    type: file
+    path: src/content-data/galeria.json
+    format: json
+    fields:
+      - { name: fotos, label: Fotos, type: image, list: true }
+
+  - name: modalidades
+    label: Modalidades
+    type: file
+    path: src/content-data/modalidades.json
+    format: json
+    fields:
+      - name: modalidades
+        label: Modalidades
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: Nombre, type: string }
+          - { name: slug, label: Identificador, type: string, description: "No cambiar: enlaza con la sección de resultados." }
+          - { name: texto, label: Descripción, type: text }
+          - { name: foto, label: Foto, type: image }
+
+  - name: quienes-somos
+    label: Quiénes somos
+    type: file
+    path: src/content-data/quienes-somos.json
+    format: json
+    fields:
+      - { name: titulo, label: Título, type: string }
+      - { name: logo, label: Logo, type: image }
+      - { name: parrafos, label: Párrafos, type: text, list: true }
+      - name: pilotosDestacados
+        label: Pilotos destacados
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: Nombre, type: string }
+          - { name: foto, label: Foto, type: image }
+
+  - name: general
+    label: Datos generales, cifras y preguntas
+    type: file
+    path: src/content-data/general.json
+    format: json
+    fields:
+      - { name: nombre, label: Nombre del sitio, type: string }
+      - { name: url, label: Dirección del sitio, type: string }
+      - { name: lema, label: Lema, type: string }
+      - { name: descripcion, label: Descripción para Google y redes, type: text }
+      - { name: email, label: Correo, type: string }
+      - { name: telefono, label: Teléfono y WhatsApp, type: string, description: "Con indicativo. Ej: +57 300 460 0085" }
+      - name: redes
+        label: Redes sociales
+        type: object
+        fields:
+          - { name: instagram, label: Instagram, type: string }
+          - { name: tiktok, label: TikTok, type: string }
+          - { name: youtube, label: YouTube, type: string }
+          - { name: facebook, label: Facebook, type: string }
+      - { name: inscripcionesBiciq, label: Enlace general de inscripciones, type: string }
+      - { name: sportity, label: Enlace a Sportity, type: string }
+      - name: cifras
+        label: Cifras
+        type: object
+        list: true
+        fields:
+          - { name: valor, label: Valor, type: string }
+          - { name: texto, label: Texto, type: string }
+      - name: faq
+        label: Preguntas frecuentes
+        type: object
+        list: true
+        fields:
+          - { name: p, label: Pregunta, type: string }
+          - { name: r, label: Respuesta, type: text }

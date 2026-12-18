@@ -1,0 +1,56 @@
+{
+  "nombre": "Gladiadores",
+  "url": "https://gladiadores.com.co",
+  "lema": "El evento de doble propósito más grande de Latinoamérica",
+  "descripcion": "Gladiadores es un campeonato de motociclismo off-road y on-road hecho por y para los pilotos del día a día. Doble propósito, enduro, niños en moto y pushbikes en válidas por toda Colombia.",
+  "email": "operaciones.bikefriend@gmail.com",
+  "telefono": "+57 300 460 0085",
+  "redes": {
+    "instagram": "https://www.instagram.com/gladiadoresoficial__",
+    "tiktok": "https://www.tiktok.com/@gladiadoresoficial_",
+    "youtube": "https://www.youtube.com/@gladiadoresoficialcol",
+    "facebook": "https://www.facebook.com/GladiadoresoficialCol"
+  },
+  "inscripcionesBiciq": "https://biciq.com/filters?q=&search=gladiadores",
+  "sportity": "https://www.sportity.com/app",
+  "cifras": [
+    {
+      "valor": "29",
+      "texto": "eventos Gladiadores"
+    },
+    {
+      "valor": "+10.600",
+      "texto": "pilotos han competido"
+    },
+    {
+      "valor": "+114.000",
+      "texto": "espectadores"
+    },
+    {
+      "valor": "~500",
+      "texto": "pilotos por válida en 2026"
+    }
+  ],
+  "faq": [
+    {
+      "p": "¿Cómo me inscribo?",
+      "r": "Las inscripciones se abren antes de cada válida en BICIQ (busca “Gladiadores”) y se anuncian en nuestras redes y en la app Sportity."
+    },
+    {
+      "p": "¿Qué motos pueden participar?",
+      "r": "Cualquier tipo de moto puede participar. Revisa el reglamento para ubicar tu categoría según tu moto y tu nivel; si tienes dudas escríbenos por WhatsApp."
+    },
+    {
+      "p": "¿Dónde veo los resultados?",
+      "r": "En la sección Resultados de esta página, en la app Sportity y en el banner de resultados junto a la tarima el día del evento."
+    },
+    {
+      "p": "¿Qué implementos de seguridad necesito?",
+      "r": "Protección de codos y torso (sirve chaqueta con protecciones), rodilleras o pantalón con protección y botas que protejan el talón en material resistente (no de tela ni punta de acero). El detalle está en el reglamento."
+    },
+    {
+      "p": "¿Puedo llevar GoPro o intercomunicador?",
+      "r": "La GoPro puede ir en la moto o en el cuerpo, nunca en el casco. Los intercomunicadores en el casco están prohibidos durante la carrera."
+    }
+  ]
+}
