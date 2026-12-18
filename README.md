@@ -21,3 +21,6 @@ npm run dev
 ```
 
 Publicación: Netlify (proyecto gladiadores-prueba) construye cada cambio en `main`.
+
+## Seguridad
+Este repositorio es público. Nunca guardes aquí claves, contraseñas ni tokens (por ejemplo de Supabase): van como variables de entorno en Netlify.
