@@ -33,10 +33,17 @@ export type Evento = {
   validaCampeonato?: number;
   nota?: string;
 };
+// El panel a veces rellena una fecha vacía con la de hoy: se ignora un "fin" anterior al inicio
+// o a más de 10 días de él (ningún evento dura tanto).
+const finValido = (inicio?: string, fin?: string) => {
+  if (!inicio || !fin) return undefined;
+  const dias = (Date.parse(fin) - Date.parse(inicio)) / 86400000;
+  return dias >= 0 && dias <= 10 ? fin : undefined;
+};
 export const eventos: Evento[] = (evs.eventos as any[]).map((e) => ({
   ...e,
   inicio: vacio(e.inicio)?.slice(0, 10),
-  fin: vacio(e.fin)?.slice(0, 10),
+  fin: finValido(vacio(e.inicio)?.slice(0, 10), vacio(e.fin)?.slice(0, 10)),
   inscripcion: vacio(e.inscripcion),
   nota: vacio(e.nota),
   validaCampeonato: vacio(e.validaCampeonato) ? Number(e.validaCampeonato) : undefined,
