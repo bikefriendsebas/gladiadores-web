@@ -1,16 +1,16 @@
 {
   "eventos": [
     {
-      "slug": "gor-2026-valida-1-mondonedo",
       "titulo": "Válida 1 · Mondoñedo",
+      "slug": "gor-2026-valida-1-mondonedo",
       "serie": "GOR Off-Road",
       "inicio": "2026-03-14",
       "fin": "2026-03-15",
       "fechaTexto": "14 y 15 de marzo de 2026",
       "lugar": "Mondoñedo, Cundinamarca",
-      "resumen": "Arranque de la temporada 2026 de Gladiadores Off-Road con todas sus modalidades: doble propósito, enduro, niños en moto y pushbikes.",
+      "resumen": "Arranque de la temporada 2026 de Gladiadores Off-Road con todas sus modalidades: doble propósito, enduro, niños en moto y pushbikes. ¿Qué esperas para vivir la experiencia?",
       "foto": "/img/fotos/gor-1095.webp",
-      "validaCampeonato": 1,
+      "validaCampeonato": "1",
       "documentos": [
         {
           "titulo": "Reglamento GOR 2026",
@@ -19,10 +19,11 @@
       ]
     },
     {
-      "slug": "gor-enduro-2026-los-laches",
       "titulo": "Gladiadores Off-Road Enduro",
+      "slug": "gor-enduro-2026-los-laches",
       "serie": "GOR Enduro",
       "inicio": "2026-05-17",
+      "fin": "2026-12-18",
       "fechaTexto": "Domingo 17 de mayo de 2026",
       "lugar": "Los Laches, Bogotá D.C.",
       "resumen": "El primer evento en Colombia que mezcla off-road y ciudad: la trocha y el asfalto en un mismo recorrido.",
@@ -39,8 +40,8 @@
       ]
     },
     {
-      "slug": "gor-2026-valida-2-girardot",
       "titulo": "Válida 2 · Girardot",
+      "slug": "gor-2026-valida-2-girardot",
       "serie": "GOR Off-Road",
       "inicio": "2026-07-04",
       "fin": "2026-07-05",
@@ -48,11 +49,11 @@
       "lugar": "Girardot, Cundinamarca",
       "resumen": "Volvemos a Girardot, una sede con un trazado y unos saltos que ponen a más de un piloto en las nubes. Aquí se empiezan a definir las posiciones del campeonato.",
       "foto": "/img/fotos/gor-4237.webp",
-      "validaCampeonato": 2
+      "validaCampeonato": "2"
     },
     {
-      "slug": "gor-2026-valida-3-santa-fe",
       "titulo": "Válida 3 · Gran final · Santa Fe de Antioquia",
+      "slug": "gor-2026-valida-3-santa-fe",
       "serie": "GOR Off-Road",
       "inicio": "2026-10-17",
       "fin": "2026-10-18",
@@ -60,7 +61,7 @@
       "lugar": "Santa Fe de Antioquia, Antioquia",
       "resumen": "La gran final de la temporada 2026, donde se coronaron los campeones de cada categoría.",
       "foto": "/img/fotos/gor-2992.webp",
-      "validaCampeonato": 3
+      "validaCampeonato": "3"
     }
   ]
 }
