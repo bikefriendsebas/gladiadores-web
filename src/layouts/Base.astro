@@ -41,6 +41,7 @@ const ld = {
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
     <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+    <script is:inline>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('fx');</script>
     <slot name="head" />
   </head>
   <body>
@@ -98,6 +99,50 @@ const ld = {
         const a = n?.classList.toggle('abierto');
         b.setAttribute('aria-expanded', String(!!a));
       });
+
+      // Aparición al hacer scroll y contador de cifras
+      if (document.documentElement.classList.contains('fx') && 'IntersectionObserver' in window) {
+        const sel = '.seccion .contenedor > :is(h2, .lead, .kicker, .btns, .aviso, .cifras, .split > *), .grid > *, .logos > div, .cifra, .podio-card, .piloto, details.cat, .docs a, .galeria img, .faq details, .cta';
+        const els = [...document.querySelectorAll(sel)].filter((el) => !el.closest('.hero, .page-head') && !el.parentElement?.closest('.rv'));
+        const io = new IntersectionObserver((entradas) => {
+          for (const en of entradas) {
+            if (!en.isIntersecting) continue;
+            en.target.classList.add('visto');
+            io.unobserve(en.target);
+          }
+        }, { rootMargin: '0px 0px -30px 0px' });
+        const vistos = new Map();
+        for (const el of els) {
+          const padre = el.parentElement;
+          const i = vistos.get(padre) ?? 0;
+          vistos.set(padre, i + 1);
+          el.style.setProperty('--d', `${Math.min(i, 8) * 0.07}s`);
+          el.classList.add('rv');
+          io.observe(el);
+        }
+        // Las cifras cuentan desde 0
+        const cuenta = new IntersectionObserver((entradas) => {
+          for (const en of entradas) {
+            if (!en.isIntersecting) continue;
+            cuenta.unobserve(en.target);
+            const el = en.target;
+            const txt = el.textContent || '';
+            const m = txt.match(/\d[\d.]*/);
+            if (!m) continue;
+            const meta = Number(m[0].replace(/\./g, ''));
+            const pre = txt.slice(0, m.index), pos = txt.slice((m.index || 0) + m[0].length);
+            const t0 = performance.now(), dur = 1400;
+            const paso = (t) => {
+              const k = Math.min(1, (t - t0) / dur);
+              const v = Math.round(meta * (1 - Math.pow(1 - k, 3)));
+              el.textContent = pre + v.toLocaleString('es-CO') + pos;
+              if (k < 1) requestAnimationFrame(paso); else el.textContent = txt;
+            };
+            requestAnimationFrame(paso);
+          }
+        }, { threshold: 0.6 });
+        document.querySelectorAll('.cifra b').forEach((b) => cuenta.observe(b));
+      }
     </script>
   </body>
 </html>
