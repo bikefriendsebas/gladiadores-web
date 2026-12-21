@@ -1,0 +1,17 @@
+---
+import type { Evento } from '../data/site';
+import { googleUrl } from '../lib/agenda';
+interface Props { e: Evento; compacto?: boolean }
+const { e, compacto = false } = Astro.props;
+const g = googleUrl(e);
+---
+{g && (
+  <details class={`agenda${compacto ? ' compacto' : ''}`}>
+    <summary class="btn btn-linea"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zm-2 8h14v10H5V10zm6 2v2H9v2h2v2h2v-2h2v-2h-2v-2h-2z"/></svg>{compacto ? 'Agendar' : 'Añadir a mi calendario'}</summary>
+    <div class="agenda-menu">
+      <a href={g} target="_blank" rel="noopener">Google Calendar</a>
+      <a href={`/eventos/${e.slug}.ics`} download>Apple Calendar (iPhone, Mac)</a>
+      <a href={`/eventos/${e.slug}.ics`} download>Outlook y otros</a>
+    </div>
+  </details>
+)}

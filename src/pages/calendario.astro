@@ -3,11 +3,18 @@ import Base from '../layouts/Base.astro';
 import EventoFila from '../components/EventoFila.astro';
 import CTA from '../components/CTA.astro';
 import { site } from '../data/site';
-import { eventosOrdenados, proximoEvento } from '../lib/util';
+import AnadirCalendario from '../components/AnadirCalendario.astro';
+import { eventosOrdenados, fechaCorta } from '../lib/util';
+// Temporada vigente = la del año más reciente con eventos; las anteriores van abajo, más discretas.
 const evs = eventosOrdenados();
-const prox = proximoEvento();
+const anio = (e: { inicio?: string }) => e.inicio?.slice(0, 4) ?? 'Por definir';
+const temporadas = [...new Set(evs.map(anio))].sort().reverse();
+const actual = temporadas[0];
+const vigentes = evs.filter((e) => anio(e) === actual);
+const anteriores = temporadas.slice(1).map((t) => ({ t, evs: evs.filter((e) => anio(e) === t) }));
+const poster = `/img/calendario-${actual}.webp`;
 ---
-<Base titulo="Calendario y eventos" descripcion="Fechas y sedes de las válidas de Gladiadores Off-Road, GOR Enduro y Gladiadores On-Road.">
+<Base titulo="Calendario y eventos" imagen="/img/calendario-2027.webp" descripcion="Fechas y sedes de las válidas de Gladiadores Off-Road, GOR Enduro y Gladiadores On-Road.">
   <section class="page-head">
     <div class="contenedor">
       <span class="kicker">Calendario</span>
@@ -17,11 +24,61 @@ const prox = proximoEvento();
   </section>
   <section class="seccion" style="padding-top:3rem">
     <div class="contenedor">
-      {!prox && <p class="aviso" style="margin-bottom:1.5rem">La temporada 2026 terminó. El calendario 2027 se publicará aquí y en nuestras redes muy pronto.</p>}
-      <h2>Temporada 2026</h2>
-      <div class="grid">{evs.map((e) => <EventoFila e={e} />)}</div>
+      <div class="split" style="align-items:start">
+        <div>
+          <span class="kicker">Campeonato Gladiadores Off-Road</span>
+          <h2>Temporada {actual}</h2>
+          <div class="grid">
+            {vigentes.map((e) => {
+              const f = fechaCorta(e);
+              return (
+                <div class="fecha27">
+                  <div class="dia"><b>{f.dia}</b><span>{f.mes}</span></div>
+                  <div>
+                    <span class="chip serie">{e.validaCampeonato ? `${e.validaCampeonato}.ª válida` : e.serie}</span>
+                    <h3>{e.lugar}</h3>
+                    <div class="muted">{e.fechaTexto}{e.nota ? ` · ${e.nota}` : ''}</div>
+                    <div class="acciones">
+                      <AnadirCalendario e={e} compacto />
+                      <a class="btn btn-linea" style="padding:.45rem .95rem;font-size:1rem" href={`/eventos/${e.slug}/`}>Ver evento</a>
+                      {e.inicio && <span class="faltan" data-inicio={e.inicio}></span>}
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+          <div class="suscribir">
+            <p><b class="oro">¿No te quieres perder ninguna?</b><br />Suscríbete y todas las fechas quedan en tu calendario. Si alguna cambia, se actualiza sola.</p>
+            <details class="agenda">
+              <summary class="btn btn-oro">Suscribirme al calendario</summary>
+              <div class="agenda-menu" style="left:auto;right:0">
+                <a href={`https://calendar.google.com/calendar/r?cid=${encodeURIComponent('webcal://gladiadores.com.co/calendario.ics')}`} target="_blank" rel="noopener">Google Calendar</a>
+                <a href="webcal://gladiadores.com.co/calendario.ics">Apple Calendar (iPhone, Mac)</a>
+                <a href={`https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent('https://gladiadores.com.co/calendario.ics')}&name=Gladiadores`} target="_blank" rel="noopener">Outlook</a>
+              </div>
+            </details>
+          </div>
+        </div>
+        <a href={poster} target="_blank" rel="noopener" style="position:sticky;top:90px"><img class="poster" src={poster} alt={`Calendario oficial ${actual} de Gladiadores`} width="1080" height="1350" /></a>
+      </div>
     </div>
   </section>
+  {anteriores.map(({ t, evs: lista }) => (
+    <section class="seccion alt" style="padding:3.5rem 0">
+      <div class="contenedor">
+        <h2 style="font-size:2rem">Temporada {t}</h2>
+        <div class="grid">{lista.map((e) => <EventoFila e={e} />)}</div>
+      </div>
+    </section>
+  ))}
+  <script>
+    // "Faltan N días" se calcula en el navegador para que nunca quede desactualizado.
+    document.querySelectorAll<HTMLElement>('[data-inicio]').forEach((el) => {
+      const dias = Math.ceil((Date.parse(el.dataset.inicio + 'T00:00:00-05:00') - Date.now()) / 86400000);
+      el.textContent = dias > 1 ? `Faltan ${dias} días` : dias === 1 ? '¡Es mañana!' : dias === 0 ? '¡Es hoy!' : '';
+    });
+  </script>
   <section class="seccion alt" id="inscripciones">
     <div class="contenedor split">
       <div>

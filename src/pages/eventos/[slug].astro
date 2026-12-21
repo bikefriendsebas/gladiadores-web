@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Podio from '../../components/Podio.astro';
 import CTA from '../../components/CTA.astro';
+import AnadirCalendario from '../../components/AnadirCalendario.astro';
 import { eventos, site, type Evento } from '../../data/site';
 import { estado, campeonato } from '../../lib/util';
 
@@ -11,7 +12,8 @@ export function getStaticPaths() {
 const { e } = Astro.props as { e: Evento };
 const st = estado(e);
 const { categorias } = campeonato();
-const v = e.validaCampeonato;
+// Los ganadores por válida solo existen para la temporada de la tabla guardada (2026).
+const v = e.inicio?.startsWith('2026') ? e.validaCampeonato : undefined;
 // Ganador de cada categoría en esa válida (más puntos en esa válida).
 const ganadores = v ? categorias.map((c) => {
   const key = (`v${v}`) as 'v1' | 'v2' | 'v3';
@@ -46,13 +48,15 @@ const ld = {
         {st !== 'finalizado' && (
           <div class="btns" style="margin-top:1.5rem">
             <a class="btn btn-oro" href={e.inscripcion ?? site.inscripcionesBiciq} target="_blank" rel="noopener">Inscribirme</a>
+            <AnadirCalendario e={e} />
             <a class="btn btn-linea" href={site.sportity} target="_blank" rel="noopener">Horarios en Sportity</a>
           </div>
         )}
       </div>
       <div class="docs">
         <h3>Documentos</h3>
-        {(e.documentos?.length ? e.documentos : [{ titulo: 'Reglamento GOR 2026', url: '/docs/reglamento-gor-2026-v1.pdf' }]).map((d) => (
+        {!e.documentos?.length && !e.inicio?.startsWith('2026') && <p class="muted">El reglamento de esta temporada se publicará aquí antes de la válida.</p>}
+        {(e.documentos?.length ? e.documentos : e.inicio?.startsWith('2026') ? [{ titulo: 'Reglamento GOR 2026', url: '/docs/reglamento-gor-2026-v1.pdf' }] : []).map((d) => (
           <a href={d.url} target="_blank" rel="noopener"><span>{d.titulo}</span><span class="oro">Descargar ↓</span></a>
         ))}
       </div>

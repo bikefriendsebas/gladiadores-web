@@ -61,6 +61,46 @@
       "resumen": "La gran final de la temporada 2026, donde se coronaron los campeones de cada categoría.",
       "foto": "/img/fotos/gor-2992.webp",
       "validaCampeonato": "3"
+    },
+    {
+      "titulo": "Válida 1 · Mondoñedo",
+      "slug": "gor-2027-valida-1-mondonedo",
+      "serie": "GOR Off-Road",
+      "inicio": "2027-03-13",
+      "fin": "2027-03-14",
+      "fechaTexto": "13 y 14 de marzo de 2027",
+      "lugar": "Mondoñedo, Cundinamarca",
+      "resumen": "Arranca la temporada 2027 de Gladiadores Off-Road en Mondoñedo, con todas las modalidades: doble propósito, enduro, niños en moto y pushbikes.",
+      "foto": "/img/fotos/gor-1095.webp",
+      "validaCampeonato": "1",
+      "documentos": []
+    },
+    {
+      "titulo": "Válida 2 · Santa Fe de Antioquia",
+      "slug": "gor-2027-valida-2-santa-fe",
+      "serie": "GOR Off-Road",
+      "inicio": "2027-06-26",
+      "fin": "2027-06-27",
+      "fechaTexto": "26 y 27 de junio de 2027",
+      "lugar": "Santa Fe de Antioquia, Antioquia",
+      "resumen": "La segunda válida de 2027 vuelve a Santa Fe de Antioquia: calor, polvo y trocha para todas las categorías.",
+      "foto": "/img/fotos/gor-0599.webp",
+      "validaCampeonato": "2",
+      "documentos": []
+    },
+    {
+      "titulo": "Válida 3 · Gran final",
+      "slug": "gor-2027-valida-3-final",
+      "serie": "GOR Off-Road",
+      "inicio": "2027-10-02",
+      "fin": "2027-10-03",
+      "fechaTexto": "2 y 3 de octubre de 2027",
+      "lugar": "Sede por confirmar",
+      "resumen": "La final del campeonato 2027, donde se definen campeones, subcampeones y terceros de cada categoría.",
+      "foto": "/img/fotos/gor-1438.webp",
+      "validaCampeonato": "3",
+      "nota": "Fechas sujetas a modificaciones.",
+      "documentos": []
     }
   ]
 }
