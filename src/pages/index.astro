@@ -8,7 +8,10 @@ import { site, cifras, modalidades, patrocinadores, galeria, quienesSomos } from
 import { eventosOrdenados, proximoEvento, campeonato, modalidadesOrden, slugify } from '../lib/util';
 
 const prox = proximoEvento();
-const evs = eventosOrdenados();
+const todos = eventosOrdenados();
+// En el inicio solo va la temporada vigente (el año más reciente con fechas); las anteriores quedan en /calendario/.
+const temporada = todos.map((e) => e.inicio?.slice(0, 4)).filter(Boolean).sort().at(-1);
+const evs = todos.filter((e) => e.inicio?.startsWith(temporada!));
 const { categorias } = campeonato();
 // La categoría con más pilotos con puntos de cada modalidad, para el resumen de la portada.
 const destacadas = modalidadesOrden
@@ -77,8 +80,8 @@ const destacadas = modalidadesOrden
   <section class="seccion" id="calendario">
     <div class="contenedor">
       <div style="display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:2rem">
-        <div><span class="kicker">Calendario y eventos</span><h2 style="margin:0">Temporada 2026</h2></div>
-        <a class="btn btn-linea" href="/calendario/">Calendario completo</a>
+        <div><span class="kicker">Calendario y eventos</span><h2 style="margin:0">Temporada {temporada}</h2></div>
+        <a class="btn btn-linea" href="/calendario/">Calendario completo y temporadas anteriores</a>
       </div>
       <div class="grid">{evs.map((e) => <EventoFila e={e} />)}</div>
     </div>

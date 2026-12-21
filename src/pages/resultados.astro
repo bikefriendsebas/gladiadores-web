@@ -1,5 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
+import hist from '../content-data/historico.json';
+import { site } from '../data/site';
+// Histórico: solo PDF de resultados que estén compartidos como lector (publico: true).
+const ORDEN = ['Doble propósito', 'Enduro', 'Niños en moto', 'Pushbikes', 'Escuderías', 'Clubes'];
+type Doc = { titulo: string; url: string; publico?: boolean };
+const visibles = (l: Doc[] = []) => l.filter((d) => d.publico !== false && d.url).sort((a, b) => ORDEN.indexOf(a.titulo) - ORDEN.indexOf(b.titulo));
+const temporadas = (hist.temporadas as any[]).map((t) => ({
+  ...t,
+  validas: (t.validas ?? []).map((v: any) => ({ ...v, documentos: visibles(v.documentos) })).filter((v: any) => v.documentos.length),
+  campeonato: visibles(t.campeonato),
+  campeonatoCategorias: visibles(t.campeonatoCategorias),
+}));
 import { campeonato, modalidadesOrden, slugify } from '../lib/util';
 const { categorias, actualizado } = campeonato();
 const porMod = modalidadesOrden.map((m) => ({ m, slug: slugify(m), cats: categorias.filter((c) => c.modalidad === m) })).filter((x) => x.cats.length);
@@ -48,6 +60,42 @@ if (otras.length) porMod.push({ m: 'Otras', slug: 'otras', cats: otras });
       ))}
     </div>
   </section>
+  <section class="seccion alt" id="historico">
+    <div class="contenedor">
+      <span class="kicker">Histórico</span>
+      <h2>Resultados oficiales por temporada</h2>
+      <p class="lead" style="margin-bottom:2rem">Los PDF oficiales de cada válida y del campeonato. Se abren en Google Drive, sin instalar nada.</p>
+      {temporadas.map((t, i) => (
+        <details class="cat temporada" open={i === 0}>
+          <summary>Temporada {t.anio}<small>{t.validas.length} válidas{t.campeonato.length || t.campeonatoCategorias.length ? ' · campeonato' : ''}</small></summary>
+          <div class="hist">
+            {t.nota && <p class="muted" style="margin:0 0 .8rem">{t.nota}</p>}
+            {(t.campeonato.length > 0 || t.campeonatoCategorias.length > 0) && (
+              <div class="hist-fila campeonato">
+                <div><b>Campeonato {t.anio}</b><span class="muted">{t.campeonato.length ? 'Tabla final por modalidad' : 'Tabla final por categoría'}</span></div>
+                <div class="hist-docs">
+                  {t.campeonato.map((d: Doc) => <a href={d.url} target="_blank" rel="noopener">{d.titulo}</a>)}
+                  {t.campeonatoCategorias.length > 0 && (
+                    <details class="cats">
+                      <summary class="pdf">Ver las {t.campeonatoCategorias.length} categorías</summary>
+                      <div class="cats-lista">{t.campeonatoCategorias.map((d: Doc) => <a href={d.url} target="_blank" rel="noopener">{d.titulo}</a>)}</div>
+                    </details>
+                  )}
+                </div>
+              </div>
+            )}
+            {t.validas.map((v: any) => (
+              <div class="hist-fila">
+                <div><b>{v.nombre}</b></div>
+                <div class="hist-docs">{v.documentos.map((d: Doc) => <a href={d.url} target="_blank" rel="noopener">{d.titulo}</a>)}</div>
+              </div>
+            ))}
+          </div>
+        </details>
+      ))}
+      <p class="muted" style="margin-top:1.2rem;font-size:.92rem">Durante cada válida, los horarios y resultados en vivo están en la app <a class="oro" href={site.sportity} target="_blank" rel="noopener">Sportity</a>.</p>
+    </div>
+  </section>
   <script>
     const botones = document.querySelectorAll<HTMLButtonElement>('.filtros button');
     const bloques = document.querySelectorAll<HTMLElement>('.bloque');
@@ -61,7 +109,7 @@ if (otras.length) porMod.push({ m: 'Otras', slug: 'otras', cats: otras });
     const q = document.getElementById('buscar') as HTMLInputElement;
     q.addEventListener('input', () => {
       const t = q.value.trim().toLowerCase();
-      document.querySelectorAll<HTMLDetailsElement>('details.cat').forEach((d) => {
+      document.querySelectorAll<HTMLDetailsElement>('.bloque details.cat').forEach((d) => {
         let hay = false;
         d.querySelectorAll<HTMLTableRowElement>('tbody tr').forEach((r) => {
           const ok = !t || r.dataset.q!.includes(t);

@@ -1,0 +1,882 @@
+{
+  "temporadas": [
+    {
+      "anio": "2026",
+      "validas": [
+        {
+          "nombre": "1.ª válida · Mondoñedo",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/1j8n0steF_lFwLkX_bAOggY8IqgXkO1EE/view",
+              "publico": true,
+              "archivo": "Resultados DP I VAL 2026 17 03 - MONDOÑEDO.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/13mH8lx1-H3y5inm_p2l3Hg7YE1F8MRqp/view",
+              "publico": true,
+              "archivo": "END I VAL 2026 17 03 - MONDOÑEDO.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/1MGEUfgab-Y3FFRdo6kvowO8A4_QtGLm1/view",
+              "publico": true,
+              "archivo": "NM I VAL 2026 17 03 - MONDOÑEDO.pdf"
+            },
+            {
+              "titulo": "Clubes",
+              "url": "https://drive.google.com/file/d/11xj0mglvXD4KsfAEHoJeOef5LDDDzDZb/view",
+              "publico": false,
+              "archivo": "Resultados Clubes I VAL 2026 17 03 - MONDOÑEDO.pdf"
+            },
+            {
+              "titulo": "Escuderías",
+              "url": "https://drive.google.com/file/d/1ZMu5lTVOO9eqIDy0TWwEwUu167ea3Njl/view",
+              "publico": true,
+              "archivo": "I VAL RESULTADOS ESCUDERÍAS.pdf"
+            },
+            {
+              "titulo": "Pushbikes",
+              "url": "https://drive.google.com/file/d/1skL6q5aD_KD5Au_Dkl16AVtKpBkn3E7v/view",
+              "publico": true,
+              "archivo": "PB I VAL 2026 17 03 - MONDOÑEDO.pdf"
+            }
+          ]
+        },
+        {
+          "nombre": "2.ª válida · Girardot",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/1KEvnfq4hLG0Vhb85StCwO0pECGMBXi4P/view",
+              "publico": true,
+              "archivo": "Resultados DP II VAL 2026 5 07 - GIRARDOT.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/1S-i4ELk98Cs-xNtcfc0BBz2eKYkuYTkw/view",
+              "publico": true,
+              "archivo": "Resultados END II VAL 2026 5 07 - GIRARDOT.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/1os3ww84AHlisTa-z0ZZKSxI2CLuXvY3c/view",
+              "publico": true,
+              "archivo": "Resultados NM II VAL 2026 4 07 - GIRARDOT.pdf"
+            },
+            {
+              "titulo": "Pushbikes",
+              "url": "https://drive.google.com/file/d/1Ikwun_R0YlIWp0urapNOGy_G4rs7eh0_/view",
+              "publico": true,
+              "archivo": "Resultados PB II VAL 2026 4 07 - GIRARDOT.pdf"
+            },
+            {
+              "titulo": "Escuderías",
+              "url": "https://drive.google.com/file/d/1GnMZgdXqeGEmoYiCbi0e-4yCeLa0fdRF/view",
+              "publico": false,
+              "archivo": "RESULTADOS ESCUDERÍA.pdf"
+            },
+            {
+              "titulo": "Clubes",
+              "url": "https://drive.google.com/file/d/1qDqqwDQ0p904pk3fMdlXXAJ71RjTeH1j/view",
+              "publico": false,
+              "archivo": "RESULTADOS CLUBES.pdf"
+            }
+          ]
+        },
+        {
+          "nombre": "3.ª válida · Santa Fe de Antioquia (final)",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/1jMPQczUa9OBeocLCJC1DVe8i5eGundfk/view",
+              "publico": true,
+              "archivo": "RESULTADOS 2026 10 18 3RA VAL GOR DP.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/1kkrn9H0cWxcoXHpoA3rIGCi40whxY3rh/view",
+              "publico": true,
+              "archivo": "RESULTADOS 2026 10 18 3RA VAL GOR END.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/1pu1nRa83WTFvl4yUJVtjOSIRuQJpVEfV/view",
+              "publico": true,
+              "archivo": "RESULTADOS 2026 10 18 3RA VAL GOR NM.pdf"
+            },
+            {
+              "titulo": "Pushbikes",
+              "url": "https://drive.google.com/file/d/1WVveNV97Q8TFxVyfGlzwfR-8ZgH-Hz-l/view",
+              "publico": true,
+              "archivo": "RESULTADOS 2026 10 18 3RA VAL GOR PUSHBIKES.pdf"
+            },
+            {
+              "titulo": "Escuderías",
+              "url": "https://drive.google.com/file/d/1KET45wq3E7HTXh5uOzqNT5RiUIBAwxZ0/view",
+              "publico": false,
+              "archivo": "Copa_de_Escuderias_2026-10-19.pdf"
+            },
+            {
+              "titulo": "Clubes",
+              "url": "https://drive.google.com/file/d/1KZqPVVnEVe2rkawDb9fAhQcdhLLXlelK/view",
+              "publico": false,
+              "archivo": "Copa_de_Clubes_2026-10-19.pdf"
+            }
+          ]
+        }
+      ],
+      "campeonato": [
+        {
+          "titulo": "Doble propósito",
+          "url": "https://drive.google.com/file/d/18GTznwdju8_f8LLC8WPuDFa07yHhOStB/view",
+          "publico": true,
+          "archivo": "CAMPEONATO DP.pdf"
+        },
+        {
+          "titulo": "Enduro",
+          "url": "https://drive.google.com/file/d/1bvsVbW8OybKMoPKkNZSRFxQYHl1iaJ2D/view",
+          "publico": true,
+          "archivo": "CAMPEONATO END.pdf"
+        },
+        {
+          "titulo": "Niños en moto",
+          "url": "https://drive.google.com/file/d/1xnntp7uR2guz352v7ttiwPyJ2xAxwk24/view",
+          "publico": true,
+          "archivo": "CAMPEONATO NM.pdf"
+        },
+        {
+          "titulo": "Pushbikes",
+          "url": "https://drive.google.com/file/d/1vTX0hYVFoHI0_w_BQEQkJJjCXlL616G3/view",
+          "publico": true,
+          "archivo": "CAMPEONATO PB.pdf"
+        },
+        {
+          "titulo": "Escuderías",
+          "url": "https://drive.google.com/file/d/1TN_Rk-_Soavvkv5pN3oKfmsM7d1MokNw/view",
+          "publico": true,
+          "archivo": "CAMPEONATO_DE_ESCUDERIAS.pdf"
+        },
+        {
+          "titulo": "Clubes",
+          "url": "https://drive.google.com/file/d/15Vpgfa-8-rosiqhJybRA5-eV9Onneq1f/view",
+          "publico": true,
+          "archivo": "CAMPEONATO_DE_CLUBES.pdf"
+        }
+      ]
+    },
+    {
+      "anio": "2025",
+      "validas": [
+        {
+          "nombre": "1.ª válida · Mondoñedo",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/19y9T1xMXQPdimcRUmcEkqBIUlWX8chF0/view",
+              "publico": true,
+              "archivo": "Resultados DP I VAL 2025 03 20 - Mondoñedo.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/1h3TTOWZiL4bwXEM0RyAgSUWqbeZebXwK/view",
+              "publico": true,
+              "archivo": "Resultados END I VAL 2025 03 20 - Mondoñedo.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/14HvYLg2yuTzkTe5kN4PQ3UEs9c1Ntw1z/view",
+              "publico": true,
+              "archivo": "Resultados NM I VAL 2025 03 20 - Mondoñedo.pdf"
+            },
+            {
+              "titulo": "Pushbikes",
+              "url": "https://drive.google.com/file/d/10Kb4fcVIdPpIcyhr_reFo2aBGnHpA0ER/view",
+              "publico": true,
+              "archivo": "Resultados PB I VAL 2025 03 20 - Mondoñedo Obsoleta.pdf"
+            }
+          ]
+        },
+        {
+          "nombre": "2.ª válida · Santa Fe de Antioquia",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/1WVSyLhoBnKJWG2nrKdwQTYq86JuvCCGE/view",
+              "publico": true,
+              "archivo": "Resultados DP II VAL 2025 06 11 - Santa Fé de Antioquia.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/1cr8ZOf8mYhlHfLXqbNd8Nz6oxRPDXRYP/view",
+              "publico": true,
+              "archivo": "Resultados END II VAL 2025 06 11 - Santa Fé de Antioquia.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/1NzCOLf9dTZOAl5cNtb-SE3RkCtGRIL_j/view",
+              "publico": true,
+              "archivo": "Resultados NM II VAL 2025 06 11 - Santa Fé de Antioquia.pdf"
+            },
+            {
+              "titulo": "Pushbikes",
+              "url": "https://drive.google.com/file/d/1zXyq83T4j1a7yAT_Kf56ojsXDbs5CJus/view",
+              "publico": true,
+              "archivo": "Resultados PB II VAL 2025 06 11 - Santa Fé de Antioquia.pdf"
+            }
+          ]
+        },
+        {
+          "nombre": "3.ª válida · Girardot",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/1AYo_41N1eZD9aAeuWgJeEMX-PZCWAmqG/view",
+              "publico": true,
+              "archivo": "Resultados DP III VAL 2025 23 11 - GIRARDOT.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/13dtw_6WRav8PVGF127SE7h55dlyGrRkf/view",
+              "publico": true,
+              "archivo": "Resultados ENDURO III VAL 2025 23 11 - GIRARDOT.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/1I-6iK77qXClgf2eYro67qqu5mCJBI2ho/view",
+              "publico": true,
+              "archivo": "Resultados NIÑOS EN MOTO III VAL 2025 23 11 - GIRARDOT.pdf"
+            },
+            {
+              "titulo": "Pushbikes",
+              "url": "https://drive.google.com/file/d/1PZi1QPmllLxZ7CWSPsR5_lz5ABDbbM8i/view",
+              "publico": true,
+              "archivo": "Resultados PUSHBIKES III VAL 2025 23 11 - GIRARDOT.pdf"
+            }
+          ]
+        }
+      ],
+      "campeonato": [
+        {
+          "titulo": "Doble propósito",
+          "url": "https://drive.google.com/file/d/1IsX1cokb6PQ-y9KalLsEGKcSKgptP1OT/view",
+          "publico": true,
+          "archivo": "Resultados campeonato 2025 DP.pdf"
+        },
+        {
+          "titulo": "Enduro",
+          "url": "https://drive.google.com/file/d/1Zq9Dbv8Yl4SWrqynJ-c2S2-_sy5emBxK/view",
+          "publico": true,
+          "archivo": "Resultados campeonato 2025 ENDURO.pdf"
+        },
+        {
+          "titulo": "Niños en moto",
+          "url": "https://drive.google.com/file/d/1hZrACAm2_9BhGkGmcn97KgDQeOwvyKva/view",
+          "publico": true,
+          "archivo": "Resultados campeonato 2025 NIÑOS EN MOTO.pdf"
+        },
+        {
+          "titulo": "Pushbikes",
+          "url": "https://drive.google.com/file/d/15t0FkTwu67N0n-XSS0GZUcGGno1IC2w-/view",
+          "publico": true,
+          "archivo": "Resultados campeonato 2025 PUSHBIKES.pdf"
+        }
+      ]
+    },
+    {
+      "anio": "2024",
+      "validas": [
+        {
+          "nombre": "1.ª válida · Mondoñedo",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/1c9OEByvt_kzOKAqO6VW06xfmdRsRJVlK/view",
+              "publico": true,
+              "archivo": "Resultados 2024 03 17 GOR241 DP.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/1cFQNYCqRRE1ShcWmIiZPwtW1LshBsAfa/view",
+              "publico": true,
+              "archivo": "Resultados 2024 03 17 GOR241 ENDURO.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/1cNogTLd5WQ3adf9F8W8Bcz4lEbXMqvm3/view",
+              "publico": true,
+              "archivo": "Resultados 2024 03 17 GOR241 NIÑOS EN MOTO.pdf"
+            },
+            {
+              "titulo": "Pushbikes",
+              "url": "https://drive.google.com/file/d/1cVU_-AAx-rTyrlVkkjIQBSOsZxPBNkh2/view",
+              "publico": true,
+              "archivo": "Resultados 2024 03 17 GOR241 PUSHBIKES.pdf"
+            }
+          ]
+        },
+        {
+          "nombre": "2.ª válida",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/1xVCXRhadxcIF5mTrgiZkw1OT0AvtPFy4/view",
+              "publico": true,
+              "archivo": "Resultados 2024 06 30 GOR242 DP.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/1xXHSIvUiiPqXdFzSUm5ieG2SDeouCcnx/view",
+              "publico": true,
+              "archivo": "Resultados 2024 06 30 GOR242 END.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/1xXhFziNjauQC4d5IW5lOjWLbwD-qlDl4/view",
+              "publico": true,
+              "archivo": "Resultados 2024 06 30 GOR242 NM.pdf"
+            },
+            {
+              "titulo": "Pushbikes",
+              "url": "https://drive.google.com/file/d/1xbi1ZEftqzoMpQ5TuZIRVLwk5rdMzf1r/view",
+              "publico": true,
+              "archivo": "Resultados 2024 06 30 GOR242 PB.pdf"
+            }
+          ]
+        },
+        {
+          "nombre": "3.ª válida",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/1BkuGI70kYDarndn2GKj-irUOTWvJPPYs/view",
+              "publico": true,
+              "archivo": "Resultados 2024 11 17 GOR243 DP.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/1BiwDo4Bqhd_Kf7OVZzhzIZBrJTy39bOz/view",
+              "publico": true,
+              "archivo": "Resultados 2024 11 17 GOR243 END.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/1BmfIONSH51V_ZdodvRPB6IuqaMDwG3_9/view",
+              "publico": true,
+              "archivo": "Resultados 2024 11 17 GOR243 NM.pdf"
+            },
+            {
+              "titulo": "Pushbikes",
+              "url": "https://drive.google.com/file/d/1BflrH2ugxTbRLwl5vNi0ubkOY74xNG_V/view",
+              "publico": true,
+              "archivo": "Resultados 2024 11 17 GOR243 PB.pdf"
+            }
+          ]
+        }
+      ],
+      "campeonato": [
+        {
+          "titulo": "Doble propósito",
+          "url": "https://drive.google.com/file/d/18W5dzqBZfZ7eEbWdZRtf51w8ZX-kFvxR/view",
+          "publico": true,
+          "archivo": "Resultados campeonato DP.pdf"
+        },
+        {
+          "titulo": "Enduro",
+          "url": "https://drive.google.com/file/d/18Wau84zdwT4tWRvF-IjGWYZzUJ6IBAtS/view",
+          "publico": true,
+          "archivo": "Resultados campeonato END.pdf"
+        },
+        {
+          "titulo": "Niños en moto",
+          "url": "https://drive.google.com/file/d/18WdIMbFFVBXol7r2BdQaAqlZYCBJWRy-/view",
+          "publico": true,
+          "archivo": "Resultados campeonato NM.pdf"
+        },
+        {
+          "titulo": "Pushbikes",
+          "url": "https://drive.google.com/file/d/18_79jtgw1q7750xAM_nhek9GrD2cYj3j/view",
+          "publico": true,
+          "archivo": "Resultados campeonato PB.pdf"
+        }
+      ]
+    },
+    {
+      "anio": "2023",
+      "validas": [
+        {
+          "nombre": "1.ª válida · Mondoñedo",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/1kRlLfhORaNKZmm40thBUpDJK6QCvkL2i/view",
+              "publico": true,
+              "archivo": "Resultados 2023 03 19 GOR I DP.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/1judFB7oXuzgNgfmHsizjhc6r3jExudoa/view",
+              "publico": true,
+              "archivo": "Resultados 2023 03 19 GOR I END.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/1kVQ2PM_14uqnm2Ma5jGi1rsfwJs-yr4A/view",
+              "publico": true,
+              "archivo": "Resultados 2023 03 18 GOR I KDZ.pdf"
+            }
+          ]
+        },
+        {
+          "nombre": "2.ª válida · Ibagué",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/1NNIdczMMcJV3J45_yq0pio1PQKCqCOGq/view",
+              "publico": true,
+              "archivo": "Resultados 2023 05 21 GOR II DP.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/1NOp54Fu8Q6uJGaDoU0V66xaEpZlQfCCN/view",
+              "publico": true,
+              "archivo": "Resultados 2023 05 21 GOR II END.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/1NUgLw-XpFcBlA2rq1UPAs1Vs2w6K1m-0/view",
+              "publico": true,
+              "archivo": "Resultados 2023 05 21 GOR II KDS.pdf"
+            },
+            {
+              "titulo": "Pushbikes",
+              "url": "https://drive.google.com/file/d/1NKuKsWjxOopIhOx4KtslGL6uUhsHVLF-/view",
+              "publico": true,
+              "archivo": "Resultados 2023 05 21 GOR II Pushbikes.pdf"
+            }
+          ]
+        },
+        {
+          "nombre": "3.ª válida · Santa Fe de Antioquia",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/10eN9XZlqloWLDUj3ZcItLcD4RMpgjmXY/view",
+              "publico": true,
+              "archivo": "Resultados 2023 08 06 GOR III DP.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/11-6WdAH9PBLWvZkwAZKxHf6nTSXB_ox5/view",
+              "publico": true,
+              "archivo": "Resultados 2023 08 06 GOR III ENDURO.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/10tICBNAs5pUU516vLDSXhN8WJj0nc9CJ/view",
+              "publico": true,
+              "archivo": "Resultados 2023 08 06 GOR III NIÑOS.pdf"
+            },
+            {
+              "titulo": "Pushbikes",
+              "url": "https://drive.google.com/file/d/10h_yHba3Mfi4xMwHHPcVorXurLQXxc_f/view",
+              "publico": true,
+              "archivo": "Resultados 2023 08 06 GOR III Pushbikes.pdf"
+            },
+            {
+              "titulo": "Escuderías",
+              "url": "https://drive.google.com/file/d/111LEHMEKWfpB5SrIs2AU8Vj6UwXTbgB_/view",
+              "publico": true,
+              "archivo": "Resultados 2023 08 06 GOR III ESCUDERÍAS.pdf"
+            }
+          ]
+        },
+        {
+          "nombre": "4.ª válida · Rionegro",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/1fFrnhGAT2KJ5nZCKAmcVZKwobhnDmqyY/view",
+              "publico": true,
+              "archivo": "Resultados 2023 11 05 GOR IV DP.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/1fMwTeth0m5aW9ddG2kngbAv2rg8pENq8/view",
+              "publico": true,
+              "archivo": "Resultados 2023 11 05 GOR IV END.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/1fVVXrwRdfO9ZVEsJtBWtr58Qx_D9wKGT/view",
+              "publico": true,
+              "archivo": "Resultados 2023 11 05 GOR IV NIÑOS.pdf"
+            },
+            {
+              "titulo": "Pushbikes",
+              "url": "https://drive.google.com/file/d/1fOdLt8duNGJQc3XM2whVM0GNI4_NpPcm/view",
+              "publico": true,
+              "archivo": "Resultados 2023 11 05 GOR IV PUSHBIKES.pdf"
+            }
+          ]
+        }
+      ],
+      "campeonatoCategorias": [
+        {
+          "titulo": "Amazonas",
+          "url": "https://drive.google.com/file/d/1J19lw1JY71uCzaAXXecR5-S5-GWdtfEX/view",
+          "publico": true
+        },
+        {
+          "titulo": "Amazonas Pro",
+          "url": "https://drive.google.com/file/d/1IyMckDXPoteNwS4F7ltGembdJSAtJUFW/view",
+          "publico": true
+        },
+        {
+          "titulo": "Ares",
+          "url": "https://drive.google.com/file/d/1JRkMHlIJrcI-szkH7JhwTZiObsjJfLZs/view",
+          "publico": true
+        },
+        {
+          "titulo": "Ares Silver",
+          "url": "https://drive.google.com/file/d/1JQz7nQIAkzP6Th68hIe-k3kEylhPZT1w/view",
+          "publico": true
+        },
+        {
+          "titulo": "Caballeros",
+          "url": "https://drive.google.com/file/d/1IYYrpfZsVz2ewFneGBxa7x5TTRBW9Isp/view",
+          "publico": true
+        },
+        {
+          "titulo": "Caballeros Pro",
+          "url": "https://drive.google.com/file/d/1IaAcrFxRiALNssC_Lp68OHN1Y6NgBRBk/view",
+          "publico": true
+        },
+        {
+          "titulo": "Centauro 2T",
+          "url": "https://drive.google.com/file/d/1Jzw8asb-vqWGjKab2A9su75JiTCzoW3Q/view",
+          "publico": true
+        },
+        {
+          "titulo": "Centauro 4T",
+          "url": "https://drive.google.com/file/d/1K0szeemZjFjl7-BzxtokzWLFikbi5KOo/view",
+          "publico": true
+        },
+        {
+          "titulo": "Centellas 4X4",
+          "url": "https://drive.google.com/file/d/1faob8HR_EWDPt4oT3SjtyB_sUnISD1y2/view",
+          "publico": true
+        },
+        {
+          "titulo": "Dragon 2T",
+          "url": "https://drive.google.com/file/d/1Ji6vbTeUss7QtXFKoaYNJXXDydivd4j6/view",
+          "publico": true
+        },
+        {
+          "titulo": "Dragon 4T",
+          "url": "https://drive.google.com/file/d/1JnQujS9lM86LCyMsXq5d7jlvMF9ln8gQ/view",
+          "publico": true
+        },
+        {
+          "titulo": "Egipcios",
+          "url": "https://drive.google.com/file/d/1IgC_ycAay_YhLF_W8kM_8CImgdzm4yME/view",
+          "publico": true
+        },
+        {
+          "titulo": "Egipcios Pro",
+          "url": "https://drive.google.com/file/d/1Ib_bC_r63b9jZeEQv0XNf9hfuPmvBR2U/view",
+          "publico": true
+        },
+        {
+          "titulo": "Escorpion 2T",
+          "url": "https://drive.google.com/file/d/1JnXfSo177iE7qjvvXvQk3NfKAd10zykz/view",
+          "publico": true
+        },
+        {
+          "titulo": "Escorpion 4T",
+          "url": "https://drive.google.com/file/d/1Jq3pBr8Azf8o-_iS-pzvHyDFzkGRBDDr/view",
+          "publico": true
+        },
+        {
+          "titulo": "Espartanos",
+          "url": "https://drive.google.com/file/d/1HAgexghu_6nQbCn79HTxOXm7_MtcH49N/view",
+          "publico": true
+        },
+        {
+          "titulo": "Espartanos Pro",
+          "url": "https://drive.google.com/file/d/1H8wsYxdSQQk5-BXePntMjhrPlb2PdqVD/view",
+          "publico": true
+        },
+        {
+          "titulo": "Fenicios",
+          "url": "https://drive.google.com/file/d/1IVpG-WVJ_jGmuJAzpW2RKxaGtduwQrpV/view",
+          "publico": true
+        },
+        {
+          "titulo": "Fenicios Pro",
+          "url": "https://drive.google.com/file/d/1IQTbnEMy0-_yD0EfAkWDoHbdXk8JmHGE/view",
+          "publico": true
+        },
+        {
+          "titulo": "Fenix 2T",
+          "url": "https://drive.google.com/file/d/1K0z1EY_pllns9EzX3SUNYaBc7OXEUwPF/view",
+          "publico": true
+        },
+        {
+          "titulo": "Fenix 4T",
+          "url": "https://drive.google.com/file/d/1K5NY_PBCe6XUIP0iQhufuTvjs_bKbxlD/view",
+          "publico": true
+        },
+        {
+          "titulo": "Germanos",
+          "url": "https://drive.google.com/file/d/1IDkDA0DjzTtVRV9J415R9do9L9IYPSU6/view",
+          "publico": true
+        },
+        {
+          "titulo": "Germanos Hero",
+          "url": "https://drive.google.com/file/d/1IQRIK0m2hXy7XuEVF3u8Eyj3n4qVPTSV/view",
+          "publico": true
+        },
+        {
+          "titulo": "Germanos Pro",
+          "url": "https://drive.google.com/file/d/1IKE3_WyOdn9I5gI3Fl2AooDSv-ea-_EF/view",
+          "publico": true
+        },
+        {
+          "titulo": "Gladiadores",
+          "url": "https://drive.google.com/file/d/1GrOZioS2nmg0Pd1OP3680dM2X6BtFN5l/view",
+          "publico": true
+        },
+        {
+          "titulo": "Gladiadores Pro",
+          "url": "https://drive.google.com/file/d/1GhoJgucll3M4uUctZBMIEPoT3cGV9v7D/view",
+          "publico": true
+        },
+        {
+          "titulo": "Griegos",
+          "url": "https://drive.google.com/file/d/1IWkxGNplYQr96SNY5EsWmbWCSwfz5-Ys/view",
+          "publico": true
+        },
+        {
+          "titulo": "Griegos Pro",
+          "url": "https://drive.google.com/file/d/1fYs7yJ0LmuGMK69f4ysKVYnEZLZ255sy/view",
+          "publico": true
+        },
+        {
+          "titulo": "Legendarios",
+          "url": "https://drive.google.com/file/d/1Gwk-lGNGDShBbp_P48avarCdI0ksx0ZB/view",
+          "publico": true
+        },
+        {
+          "titulo": "Legendarios Pro",
+          "url": "https://drive.google.com/file/d/1Gs1HBfn5jMoOm1W_hleOr70_Jkr2xk4e/view",
+          "publico": true
+        },
+        {
+          "titulo": "Minotauro 2T",
+          "url": "https://drive.google.com/file/d/1JZirAzXymvNVDR2ZvfGwe_a7XgkvRDlS/view",
+          "publico": true
+        },
+        {
+          "titulo": "Minotauro 4T",
+          "url": "https://drive.google.com/file/d/1Ncbkwczl9YTuY0Z7EGYtFy0OS79PJuyX/view",
+          "publico": true
+        },
+        {
+          "titulo": "Odin",
+          "url": "https://drive.google.com/file/d/1JWOUdWnkGxMqZrfcloBE8Tbo2ml91AFF/view",
+          "publico": true
+        },
+        {
+          "titulo": "Persas",
+          "url": "https://drive.google.com/file/d/1IjH18p77h4bZ7uDOPt3ncI1GfhdZCI4y/view",
+          "publico": true
+        },
+        {
+          "titulo": "Persas Pro",
+          "url": "https://drive.google.com/file/d/1IiiBfYeZ8Zzrxvdg0HGRavzWIBpE3pGw/view",
+          "publico": true
+        },
+        {
+          "titulo": "Pretorianos",
+          "url": "https://drive.google.com/file/d/1IDVpH1jjJqpESy8Te2ceNn9kfh2Wq2Dm/view",
+          "publico": true
+        },
+        {
+          "titulo": "Pretorianos Pro",
+          "url": "https://drive.google.com/file/d/1HjSftCGkjaM7B3Xuqr4NTHdoI5KcHvL_/view",
+          "publico": true
+        },
+        {
+          "titulo": "Ramses",
+          "url": "https://drive.google.com/file/d/1JMcYrToyKT-6tGlw2QFT5L_UUSn2Xt1g/view",
+          "publico": true
+        },
+        {
+          "titulo": "Ramses Pro",
+          "url": "https://drive.google.com/file/d/1JJFXP6bBRmUt7BUYu61Cntc_rjXjMVZA/view",
+          "publico": true
+        },
+        {
+          "titulo": "Ramses Silver",
+          "url": "https://drive.google.com/file/d/1JJYVCBmGtieJw2ABgYWtVRJqvqf-1eHr/view",
+          "publico": true
+        },
+        {
+          "titulo": "Romanos",
+          "url": "https://drive.google.com/file/d/1HWpuv7hFXS4yZiyoG1NJqiKFBzF8J6rh/view",
+          "publico": true
+        },
+        {
+          "titulo": "Romanos Pro",
+          "url": "https://drive.google.com/file/d/1HCGqQmAIehFdpc-mZBYoJs4a7mm26PE9/view",
+          "publico": true
+        },
+        {
+          "titulo": "Samurai 4X2",
+          "url": "https://drive.google.com/file/d/1ImNSUNxQFDAcNmNpD11vxXN97kKytYX0/view",
+          "publico": true
+        },
+        {
+          "titulo": "Samurai 4X4",
+          "url": "https://drive.google.com/file/d/1ImxWPXA6XSfcoPCmbQRYcMCB84mpYokV/view",
+          "publico": true
+        },
+        {
+          "titulo": "Semitas Honda",
+          "url": "https://drive.google.com/file/d/1IgxvaezVPMiRY6f3snEHBb8GP8fQlneX/view",
+          "publico": true
+        },
+        {
+          "titulo": "Troyanos",
+          "url": "https://drive.google.com/file/d/1IhFrTSf5nnbRWB4LSeant060US6Pl-GM/view",
+          "publico": true
+        },
+        {
+          "titulo": "Troyanos Pro",
+          "url": "https://drive.google.com/file/d/1Igyme5t21DIem6o3vk7eobZCuc0S0pja/view",
+          "publico": true
+        },
+        {
+          "titulo": "Valquirias",
+          "url": "https://drive.google.com/file/d/1JDz_T7iIHOAOSePp-0gsqVUbYWVWTRPJ/view",
+          "publico": true
+        },
+        {
+          "titulo": "Valquirias Pro",
+          "url": "https://drive.google.com/file/d/1J6FAdDQYbHttmnIEoNbv3jXgseYY3-9Z/view",
+          "publico": true
+        },
+        {
+          "titulo": "Vikingos",
+          "url": "https://drive.google.com/file/d/1Hh0ywgbrukO6hL4Wh1WSfpcBOkBXlX9x/view",
+          "publico": true
+        },
+        {
+          "titulo": "Vikingos Pro",
+          "url": "https://drive.google.com/file/d/1HgSqvmkomGznqfRUv3TYX9jdUwoZYngt/view",
+          "publico": true
+        }
+      ]
+    },
+    {
+      "anio": "2022",
+      "validas": [
+        {
+          "nombre": "1.ª válida · Mondoñedo",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/1Dc31vANFtw_bYdVWwVYanOwjbnyINmR6/view",
+              "publico": true,
+              "archivo": "DP 2022 03 20 GLA I MONDOÑEDO.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/1DegCZH46_Tgp2AZxDfas3VnD8OFn3mz0/view",
+              "publico": true,
+              "archivo": "ENDURO 2022 03 20 GLA I MONDOÑEDO 1.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/1DWR1k6gJQwqRKaBh9-CIZy6vYO0wq-ew/view",
+              "publico": true,
+              "archivo": "NIÑOS 2022 03 20 GLA I MONDOÑEDO 1.pdf"
+            }
+          ]
+        },
+        {
+          "nombre": "2.ª válida · Santa Fe de Antioquia",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/14S7ITY1DnayrRkf37A8U1yzmjZLETNDV/view",
+              "publico": true,
+              "archivo": "Resultados 2022 06 26 GOR II DP.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/14ZYFQExnZGhuvH9pq1XqlZHrpGxNyRJL/view",
+              "publico": true,
+              "archivo": "Resultados 2022 06 27 GOR II END.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/14a3EERf-n6N728FWibTFDINiyk-rF6F6/view",
+              "publico": true,
+              "archivo": "Resultados 2022 06 27 GOR II KDS.pdf"
+            }
+          ]
+        },
+        {
+          "nombre": "3.ª válida · Girardot",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/140XsHkcqbJjL0i2rMD97QgmjgF0fobgX/view",
+              "publico": true,
+              "archivo": "Resultados 2022 08 14 GOR III DP.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/141opuR239iHKgThp_WSMZIIdL63DbJgl/view",
+              "publico": true,
+              "archivo": "Resultados 2022 08 15 GOR III END.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/14Gm4Ehe0zIgJgrYXyzXKBqbXfhXBz7Rl/view",
+              "publico": true,
+              "archivo": "Resultados 2022 08 15 GOR III KDS.pdf"
+            }
+          ]
+        },
+        {
+          "nombre": "4.ª válida · Rionegro",
+          "documentos": [
+            {
+              "titulo": "Doble propósito",
+              "url": "https://drive.google.com/file/d/13kR_FW2IPUWQIX7JMReQO_Tl3lLFZeSX/view",
+              "publico": true,
+              "archivo": "Resultados 2022 11 06 GOR IV DP.pdf"
+            },
+            {
+              "titulo": "Enduro",
+              "url": "https://drive.google.com/file/d/13hRNhSsr958yfnLLU76c69gcynk_JR6f/view",
+              "publico": true,
+              "archivo": "Resultados 2022 11 06 GOR IV END.pdf"
+            },
+            {
+              "titulo": "Niños en moto",
+              "url": "https://drive.google.com/file/d/13c_9bnZGD2BZz022yUkr2Tnfs6sERrbI/view",
+              "publico": true,
+              "archivo": "Resultados 2022 11 05 GOR IV Niños.pdf"
+            }
+          ]
+        }
+      ],
+      "nota": "En 2022 no hubo campeonato: cada válida fue una fecha independiente."
+    }
+  ]
+}
