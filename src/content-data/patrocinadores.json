@@ -1,28 +1,72 @@
 {
   "patrocinadores": [
     {
-      "nombre": "CFMOTO",
-      "logo": "/img/patrocinadores/logo-cfmoto-hzl-blanco.webp"
+      "nombre": "Mobil 1",
+      "logo": "/img/patrocinadores/mobil.webp"
+    },
+    {
+      "nombre": "Terpel GT Extra 98",
+      "logo": "/img/patrocinadores/gp-extra.webp"
+    },
+    {
+      "nombre": "Monster Energy",
+      "logo": "/img/patrocinadores/monster2.webp"
     },
     {
       "nombre": "KTM",
       "logo": "/img/patrocinadores/ktm-1.webp"
     },
     {
+      "nombre": "Husqvarna",
+      "logo": "/img/Logo Husqvarna cuadrado.png"
+    },
+    {
+      "nombre": "GasGas",
+      "logo": "/img/Logo GASGAS CUADRADO.png"
+    },
+    {
+      "nombre": "CFMOTO",
+      "logo": "/img/patrocinadores/logo-cfmoto-hzl-blanco.webp"
+    },
+    {
       "nombre": "Hero",
       "logo": "/img/patrocinadores/hero.webp"
+    },
+    {
+      "nombre": "Auteco",
+      "logo": "/img/patrocinadores/auteco.webp"
+    },
+    {
+      "nombre": "AKT Motos",
+      "logo": "/img/patrocinadores/akt-moto.webp"
     },
     {
       "nombre": "Yamaha",
       "logo": "/img/patrocinadores/yamaha.webp"
     },
     {
-      "nombre": "Honda",
-      "logo": "/img/patrocinadores/honda.webp"
+      "nombre": "Grupo UMA",
+      "logo": "/img/patrocinadores/grupo-uma.webp"
+    },
+    {
+      "nombre": "Pulsar",
+      "logo": "/img/patrocinadores/pulsar2.webp"
+    },
+    {
+      "nombre": "Boxer",
+      "logo": "/img/patrocinadores/boxer.webp"
     },
     {
       "nombre": "Suzuki",
       "logo": "/img/patrocinadores/suzuki.webp"
+    },
+    {
+      "nombre": "TVS",
+      "logo": "/img/patrocinadores/tvs.webp"
+    },
+    {
+      "nombre": "Honda",
+      "logo": "/img/patrocinadores/honda.webp"
     },
     {
       "nombre": "BMW Motorrad",
@@ -31,14 +75,6 @@
     {
       "nombre": "Ducati",
       "logo": "/img/patrocinadores/ducati.webp"
-    },
-    {
-      "nombre": "Husqvarna",
-      "logo": "/img/patrocinadores/husqvarna-logo.webp"
-    },
-    {
-      "nombre": "GasGas",
-      "logo": "/img/patrocinadores/gasgas.webp"
     },
     {
       "nombre": "Royal Enfield",
@@ -53,26 +89,6 @@
       "logo": "/img/patrocinadores/kove.webp"
     },
     {
-      "nombre": "TVS",
-      "logo": "/img/patrocinadores/tvs.webp"
-    },
-    {
-      "nombre": "Pulsar",
-      "logo": "/img/patrocinadores/pulsar2.webp"
-    },
-    {
-      "nombre": "Boxer",
-      "logo": "/img/patrocinadores/boxer.webp"
-    },
-    {
-      "nombre": "Auteco",
-      "logo": "/img/patrocinadores/auteco.webp"
-    },
-    {
-      "nombre": "AKT Motos",
-      "logo": "/img/patrocinadores/akt-moto.webp"
-    },
-    {
       "nombre": "Sherco",
       "logo": "/img/patrocinadores/sherco.webp"
     },
@@ -85,24 +101,12 @@
       "logo": "/img/patrocinadores/castrol.webp"
     },
     {
-      "nombre": "Mobil 1",
-      "logo": "/img/patrocinadores/mobil.webp"
-    },
-    {
-      "nombre": "Terpel GT Extra 98",
-      "logo": "/img/patrocinadores/gp-extra.webp"
-    },
-    {
       "nombre": "Metzeler",
       "logo": "/img/patrocinadores/metzeler.webp"
     },
     {
-      "nombre": "Monster Energy",
-      "logo": "/img/patrocinadores/monster2.webp"
-    },
-    {
       "nombre": "Electrolit",
-      "logo": "/img/patrocinadores/electrolit.webp"
+      "logo": "/img/LOGO_ELECTROLIT_BLANCO_rgb.png"
     },
     {
       "nombre": "Alpinestars",
@@ -159,10 +163,6 @@
     {
       "nombre": "Magna",
       "logo": "/img/patrocinadores/magna.webp"
-    },
-    {
-      "nombre": "Grupo UMA",
-      "logo": "/img/patrocinadores/grupo-uma.webp"
     },
     {
       "nombre": "SATA",
