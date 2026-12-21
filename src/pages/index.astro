@@ -4,7 +4,7 @@ import EventoFila from '../components/EventoFila.astro';
 import Podio from '../components/Podio.astro';
 import CTA from '../components/CTA.astro';
 import AnadirCalendario from '../components/AnadirCalendario.astro';
-import { site, cifras, modalidades, patrocinadores, galeria, quienesSomos } from '../data/site';
+import { site, cifras, modalidades, patrocinadores, patrocinadoresHistoricos, galeria, quienesSomos } from '../data/site';
 import { eventosOrdenados, proximoEvento, campeonato, modalidadesOrden, slugify } from '../lib/util';
 
 const prox = proximoEvento();
@@ -118,7 +118,7 @@ const destacadas = modalidadesOrden
     </div>
     <div class="cinta">
       <div class="cinta-track">
-        {[...patrocinadores, ...patrocinadores].map((p) => <img src={p.logo} alt={p.nombre} loading="lazy" />)}
+        {[...patrocinadores, ...patrocinadoresHistoricos, ...patrocinadores, ...patrocinadoresHistoricos].map((p) => <img src={p.logo} alt={p.nombre} loading="lazy" />)}
       </div>
     </div>
   </section>

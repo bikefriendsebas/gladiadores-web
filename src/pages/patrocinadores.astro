@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { patrocinadores, patrocinadoresHistoricos, site } from '../data/site';
+const todos = [...patrocinadores, ...patrocinadoresHistoricos];
 ---
 <Base titulo="Patrocinadores" descripcion="Las marcas que respaldan Gladiadores y cómo ser patrocinador del campeonato.">
   <section class="page-head">
@@ -12,17 +13,7 @@ import { patrocinadores, patrocinadoresHistoricos, site } from '../data/site';
   </section>
   <section class="seccion" style="padding-top:3rem">
     <div class="contenedor">
-      <span class="kicker">Temporada 2026</span>
-      <h2>Patrocinadores de la temporada</h2>
-      <div class="logos">{patrocinadores.map((p) => <div title={p.nombre}><img src={p.logo} alt={p.nombre} loading="lazy" /></div>)}</div>
-      {patrocinadoresHistoricos.length > 0 && (
-        <div class="historicos">
-          <span class="kicker">Gracias por su historia</span>
-          <h2>Patrocinadores históricos</h2>
-          <p class="lead">Marcas que han acompañado a Gladiadores en temporadas anteriores.</p>
-          <div class="logos logos-hist">{patrocinadoresHistoricos.map((p) => <div title={p.nombre}><img src={p.logo} alt={p.nombre} loading="lazy" /></div>)}</div>
-        </div>
-      )}
+      <div class="logos">{todos.map((p) => <div title={p.nombre}><img src={p.logo} alt={p.nombre} loading="lazy" /></div>)}</div>
     </div>
   </section>
   <section class="seccion alt" id="ser-patrocinador">
