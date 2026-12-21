@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import EventoFila from '../components/EventoFila.astro';
 import Podio from '../components/Podio.astro';
 import CTA from '../components/CTA.astro';
+import AnadirCalendario from '../components/AnadirCalendario.astro';
 import { site, cifras, modalidades, patrocinadores, galeria, quienesSomos } from '../data/site';
 import { eventosOrdenados, proximoEvento, campeonato, modalidadesOrden, slugify } from '../lib/util';
 
@@ -26,11 +27,11 @@ const destacadas = modalidadesOrden
         <a class="btn btn-linea" href="/resultados/">Resultados 2026</a>
       </div>
       {prox ? (
-        <a class="proximo" href={`/eventos/${prox.slug}/`} style="text-decoration:none">
+        <div class="proximo">
           <span class="chip proximo">Próxima válida</span>
-          <div><b style="font-family:var(--titulo);font-size:1.4rem;text-transform:uppercase">{prox.titulo}</b><div class="muted">{prox.lugar} · {prox.fechaTexto}</div></div>
-          <span class="btn btn-oro" style="padding:.5rem 1.1rem">Ver</span>
-        </a>
+          <a href={`/eventos/${prox.slug}/`} style="text-decoration:none"><b style="font-family:var(--titulo);font-size:1.4rem;text-transform:uppercase">{prox.titulo}</b><div class="muted">{prox.lugar} · {prox.fechaTexto}</div></a>
+          <div class="btns" style="gap:.5rem"><AnadirCalendario e={prox} compacto /><a class="btn btn-oro" style="padding:.45rem 1rem;font-size:1rem" href="/calendario/">Calendario {prox.inicio?.slice(0, 4)}</a></div>
+        </div>
       ) : (
         <div class="proximo">
           <span class="chip proximo">Temporada 2027</span>

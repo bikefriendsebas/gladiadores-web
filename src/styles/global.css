@@ -257,3 +257,24 @@ tbody tr:hover td { background: rgba(242,182,50,.1); }
   .page-head.foto > img, .hero-fondo, .chip.proximo { animation: none; }
   .podio-card:hover, .logos div:hover, .piloto:hover, .docs a:hover, .evento:hover { transform: none; }
 }
+
+/* Añadir a mi calendario */
+.agenda { position: relative; display: inline-block; }
+.agenda summary { list-style: none; }
+.agenda summary::-webkit-details-marker { display: none; }
+.agenda summary svg { width: 20px; height: 20px; fill: currentColor; }
+.agenda.compacto summary { padding: .45rem .95rem; font-size: 1rem; }
+.agenda-menu { position: absolute; z-index: 20; top: calc(100% + .4rem); left: 0; min-width: 240px; background: var(--negro-3); border: 1px solid var(--oro); border-radius: 12px; padding: .4rem; box-shadow: 0 14px 36px rgba(0,0,0,.55); }
+.agenda-menu a { display: block; padding: .65rem .9rem; border-radius: 8px; text-decoration: none; font-weight: 600; }
+.agenda-menu a:hover { background: rgba(242,182,50,.14); color: var(--oro); }
+.suscribir { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; background: linear-gradient(110deg, rgba(242,182,50,.16), rgba(200,49,43,.14)); border: 1px solid rgba(242,182,50,.45); border-radius: var(--radio); padding: 1.3rem 1.5rem; margin-top: 1.6rem; }
+.suscribir p { margin: 0; color: #e6e2d6; }
+.fecha27 { display: grid; grid-template-columns: 110px 1fr; gap: 1.2rem; align-items: center; background: var(--negro-3); border: 1px solid var(--linea); border-left: 5px solid var(--oro); border-radius: var(--radio); padding: 1.2rem 1.4rem; }
+.fecha27 .dia { font-family: var(--titulo); text-align: center; line-height: 1; }
+.fecha27 .dia b { display: block; font-size: 2.4rem; color: var(--oro); }
+.fecha27 .dia span { letter-spacing: .12em; font-size: .95rem; }
+.fecha27 h3 { margin: .2rem 0 .1rem; }
+.fecha27 .acciones { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .8rem; align-items: center; }
+.fecha27 .faltan { font-family: var(--titulo); text-transform: uppercase; letter-spacing: .08em; color: var(--gris); font-size: .95rem; }
+.poster { width: 100%; height: auto; border-radius: var(--radio); border: 1px solid var(--linea); box-shadow: 0 20px 50px rgba(0,0,0,.5); }
+@media (max-width: 640px) { .fecha27 { grid-template-columns: 1fr; } .fecha27 .dia { text-align: left; } }

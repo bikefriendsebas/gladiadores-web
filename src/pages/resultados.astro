@@ -1,4 +1,5 @@
 ---
+import { site } from '../data/site';
 import Base from '../layouts/Base.astro';
 import { campeonato, modalidadesOrden, slugify } from '../lib/util';
 const { categorias, actualizado } = campeonato();
@@ -46,6 +47,26 @@ if (otras.length) porMod.push({ m: 'Otras', slug: 'otras', cats: otras });
           ))}
         </div>
       ))}
+    </div>
+  </section>
+  <section class="seccion alt" id="historico">
+    <div class="contenedor">
+      <span class="kicker">Histórico</span>
+      <h2>Temporadas anteriores</h2>
+      <p class="lead" style="margin-bottom:2rem">Resultados oficiales de cada válida en PDF y tablas del campeonato de años anteriores.</p>
+      <div class="grid g3">
+        {['2025', '2024', '2023', '2022', '2021', '2020'].map((t) => (
+          <div class="podio-card historia">
+            <span class="kicker">Gladiadores</span>
+            <h3 style="font-size:2.2rem">Temporada {t}</h3>
+            <div class="btns" style="margin-top:1rem;gap:.5rem">
+              <a class="btn btn-oro" style="padding:.45rem 1rem;font-size:1rem" href="#" target="_blank" rel="noopener">Resultados PDF</a>
+              <a class="btn btn-linea" style="padding:.45rem 1rem;font-size:1rem" href={site.sportity} target="_blank" rel="noopener">Ver en Sportity</a>
+            </div>
+          </div>
+        ))}
+      </div>
+      <p class="muted" style="margin-top:1.5rem;font-size:.9rem">Los PDF se abren en Google Drive, sin instalar nada. En Sportity también puedes ver horarios y resultados en vivo durante cada válida.</p>
     </div>
   </section>
   <script>
