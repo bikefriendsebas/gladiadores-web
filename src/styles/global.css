@@ -180,7 +180,7 @@ tr.top td { background: rgba(242,182,50,.06); }
 .redes { display: flex; gap: .8rem; margin-top: 1rem; }
 .redes a { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--linea); display: grid; place-items: center; }
 .redes svg { width: 18px; height: 18px; fill: currentColor; }
-.wa-flotante { position: fixed; right: 18px; bottom: 18px; z-index: 60; width: 58px; height: 58px; border-radius: 50%; background: #25d366; display: grid; place-items: center; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+.wa-flotante { position: fixed; right: 18px; bottom: 76px; z-index: 60; width: 58px; height: 58px; border-radius: 50%; background: #25d366; display: grid; place-items: center; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
 .wa-flotante svg { width: 30px; height: 30px; fill: #fff; }
 .aviso { background: rgba(242,182,50,.1); border: 1px solid rgba(242,182,50,.35); border-radius: 10px; padding: .9rem 1.1rem; font-size: .92rem; color: #e9dcb8; }
 .docs a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 1.2rem; background: var(--negro-3); border: 1px solid var(--linea); border-radius: 12px; text-decoration: none; margin-bottom: .6rem; }
