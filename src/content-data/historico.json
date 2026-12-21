@@ -27,7 +27,7 @@
             {
               "titulo": "Clubes",
               "url": "https://drive.google.com/file/d/11xj0mglvXD4KsfAEHoJeOef5LDDDzDZb/view",
-              "publico": false,
+              "publico": true,
               "archivo": "Resultados Clubes I VAL 2026 17 03 - MONDOÑEDO.pdf"
             },
             {
@@ -74,13 +74,13 @@
             {
               "titulo": "Escuderías",
               "url": "https://drive.google.com/file/d/1GnMZgdXqeGEmoYiCbi0e-4yCeLa0fdRF/view",
-              "publico": false,
+              "publico": true,
               "archivo": "RESULTADOS ESCUDERÍA.pdf"
             },
             {
               "titulo": "Clubes",
               "url": "https://drive.google.com/file/d/1qDqqwDQ0p904pk3fMdlXXAJ71RjTeH1j/view",
-              "publico": false,
+              "publico": true,
               "archivo": "RESULTADOS CLUBES.pdf"
             }
           ]
@@ -115,13 +115,13 @@
             {
               "titulo": "Escuderías",
               "url": "https://drive.google.com/file/d/1KET45wq3E7HTXh5uOzqNT5RiUIBAwxZ0/view",
-              "publico": false,
+              "publico": true,
               "archivo": "Copa_de_Escuderias_2026-10-19.pdf"
             },
             {
               "titulo": "Clubes",
               "url": "https://drive.google.com/file/d/1KZqPVVnEVe2rkawDb9fAhQcdhLLXlelK/view",
-              "publico": false,
+              "publico": true,
               "archivo": "Copa_de_Clubes_2026-10-19.pdf"
             }
           ]
