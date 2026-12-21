@@ -52,5 +52,7 @@ export const eventos: Evento[] = (evs.eventos as any[]).map((e) => ({
 
 export const quienesSomos = { titulo: qs.titulo, logo: qs.logo, parrafos: qs.parrafos as string[] };
 export const pilotosDestacados: { nombre: string; foto: string }[] = qs.pilotosDestacados ?? [];
-export const patrocinadores: { nombre: string; logo: string }[] = pats.patrocinadores ?? [];
+export const todosPatrocinadores: { nombre: string; logo: string; historico?: boolean }[] = pats.patrocinadores ?? [];
+export const patrocinadores = todosPatrocinadores.filter((p) => !p.historico);
+export const patrocinadoresHistoricos = todosPatrocinadores.filter((p) => p.historico);
 export const galeria: string[] = gal.fotos ?? [];

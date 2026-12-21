@@ -68,6 +68,7 @@ content:
         fields:
           - { name: nombre, label: Marca, type: string, required: true }
           - { name: logo, label: Logo, type: image, description: "PNG o WEBP con fondo transparente, versión clara (el sitio es oscuro)." }
+          - { name: historico, label: Patrocinador histórico, type: boolean, default: false, description: "Actívalo si la marca ya no está en la temporada actual: pasa a la sección de históricos." }
 
   - name: galeria
     label: Galería

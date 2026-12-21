@@ -1,192 +1,314 @@
 {
   "patrocinadores": [
     {
-      "nombre": "Mobil Super 4T Ultimate",
-      "logo": "/img/MOBIL SUPER ULTIMATE.png"
-    },
-    {
-      "nombre": "Terpel GT Extra 98",
-      "logo": "/img/patrocinadores/gp-extra.webp"
-    },
-    {
       "nombre": "Monster Energy",
-      "logo": "/img/patrocinadores/monster2.webp"
-    },
-    {
-      "nombre": "KTM",
-      "logo": "/img/patrocinadores/ktm-1.webp"
-    },
-    {
-      "nombre": "Husqvarna",
-      "logo": "/img/Logo Husqvarna cuadrado.png"
-    },
-    {
-      "nombre": "GasGas",
-      "logo": "/img/Logo GASGAS CUADRADO.png"
-    },
-    {
-      "nombre": "CFMOTO",
-      "logo": "/img/patrocinadores/logo-cfmoto-hzl-blanco.webp"
-    },
-    {
-      "nombre": "Hero",
-      "logo": "/img/patrocinadores/hero.webp"
+      "logo": "/img/patrocinadores/monster2.webp",
+      "historico": false
     },
     {
       "nombre": "Auteco",
-      "logo": "/img/patrocinadores/auteco.webp"
+      "logo": "/img/patrocinadores/auteco.webp",
+      "historico": false
     },
     {
-      "nombre": "AKT Motos",
-      "logo": "/img/patrocinadores/akt-moto.webp"
+      "nombre": "Mobil Super 4T Ultimate",
+      "logo": "/img/MOBIL SUPER ULTIMATE.png",
+      "historico": false
+    },
+    {
+      "nombre": "Kawasaki",
+      "logo": "/img/patrocinadores/kawasaki.png",
+      "historico": false
+    },
+    {
+      "nombre": "IRC Tire",
+      "logo": "/img/patrocinadores/irc-tire.png",
+      "historico": false
+    },
+    {
+      "nombre": "MRX",
+      "logo": "/img/patrocinadores/mrx.png",
+      "historico": false
     },
     {
       "nombre": "Yamaha",
-      "logo": "/img/patrocinadores/yamaha.webp"
-    },
-    {
-      "nombre": "Grupo UMA",
-      "logo": "/img/patrocinadores/grupo-uma.webp"
-    },
-    {
-      "nombre": "Pulsar",
-      "logo": "/img/patrocinadores/pulsar2.webp"
-    },
-    {
-      "nombre": "Boxer",
-      "logo": "/img/patrocinadores/boxer.webp"
-    },
-    {
-      "nombre": "Suzuki",
-      "logo": "/img/patrocinadores/suzuki.webp"
-    },
-    {
-      "nombre": "TVS",
-      "logo": "/img/patrocinadores/tvs.webp"
-    },
-    {
-      "nombre": "Honda",
-      "logo": "/img/patrocinadores/honda.webp"
-    },
-    {
-      "nombre": "BMW Motorrad",
-      "logo": "/img/patrocinadores/bmw.webp"
-    },
-    {
-      "nombre": "Ducati",
-      "logo": "/img/patrocinadores/ducati.webp"
-    },
-    {
-      "nombre": "Royal Enfield",
-      "logo": "/img/patrocinadores/royal-enfield.webp"
-    },
-    {
-      "nombre": "Benelli",
-      "logo": "/img/patrocinadores/benelli.webp"
-    },
-    {
-      "nombre": "Kove",
-      "logo": "/img/patrocinadores/kove.webp"
-    },
-    {
-      "nombre": "Sherco",
-      "logo": "/img/patrocinadores/sherco.webp"
-    },
-    {
-      "nombre": "Ford",
-      "logo": "/img/patrocinadores/logo_ford_singnature-blanco.webp"
-    },
-    {
-      "nombre": "Castrol",
-      "logo": "/img/patrocinadores/castrol.webp"
-    },
-    {
-      "nombre": "Metzeler",
-      "logo": "/img/patrocinadores/metzeler.webp"
-    },
-    {
-      "nombre": "Electrolit",
-      "logo": "/img/LOGO_ELECTROLIT_BLANCO_rgb.png"
-    },
-    {
-      "nombre": "Alpinestars",
-      "logo": "/img/patrocinadores/alpinestars.webp"
-    },
-    {
-      "nombre": "Acerbis",
-      "logo": "/img/patrocinadores/acerbis.webp"
-    },
-    {
-      "nombre": "Airoh",
-      "logo": "/img/patrocinadores/airoh.webp"
-    },
-    {
-      "nombre": "Bell Helmets",
-      "logo": "/img/patrocinadores/bell-helmets.webp"
-    },
-    {
-      "nombre": "Fasthouse",
-      "logo": "/img/patrocinadores/fasthouse-1.webp"
-    },
-    {
-      "nombre": "Spartan Helmets",
-      "logo": "/img/patrocinadores/spartan-helmets.webp"
-    },
-    {
-      "nombre": "Inducascos",
-      "logo": "/img/patrocinadores/inducascos.webp"
-    },
-    {
-      "nombre": "ADT Motowear",
-      "logo": "/img/patrocinadores/adt.webp"
-    },
-    {
-      "nombre": "Muc-Off",
-      "logo": "/img/patrocinadores/muc-off.webp"
-    },
-    {
-      "nombre": "N2 Suspension Work",
-      "logo": "/img/patrocinadores/n2-suspension-work-1.webp"
-    },
-    {
-      "nombre": "Forteza",
-      "logo": "/img/patrocinadores/forteza.webp"
-    },
-    {
-      "nombre": "Vitrix",
-      "logo": "/img/patrocinadores/vitrix.webp"
-    },
-    {
-      "nombre": "LGP",
-      "logo": "/img/patrocinadores/lgp.webp"
-    },
-    {
-      "nombre": "Magna",
-      "logo": "/img/patrocinadores/magna.webp"
-    },
-    {
-      "nombre": "SATA",
-      "logo": "/img/patrocinadores/sata.webp"
-    },
-    {
-      "nombre": "Stanley",
-      "logo": "/img/Stanley.png"
+      "logo": "/img/patrocinadores/yamaha.webp",
+      "historico": false
     },
     {
       "nombre": "Feria 2 Ruedas",
-      "logo": "/img/patrocinadores/f2r.webp"
+      "logo": "/img/patrocinadores/f2r.webp",
+      "historico": false
     },
     {
-      "nombre": "Publimotos",
-      "logo": "/img/patrocinadores/publimotos.webp"
+      "nombre": "California Xtreme",
+      "logo": "/img/patrocinadores/california-xtreme.png",
+      "historico": false
     },
     {
-      "nombre": "Motos & Accesorios",
-      "logo": "/img/patrocinadores/motos-y-accesorios-1.webp"
+      "nombre": "Suzuki",
+      "logo": "/img/patrocinadores/suzuki.webp",
+      "historico": false
+    },
+    {
+      "nombre": "Grupo Altum",
+      "logo": "/img/patrocinadores/grupo-altum.png",
+      "historico": false
+    },
+    {
+      "nombre": "Imbra",
+      "logo": "/img/patrocinadores/imbra.png",
+      "historico": false
+    },
+    {
+      "nombre": "Hero",
+      "logo": "/img/patrocinadores/hero.webp",
+      "historico": false
+    },
+    {
+      "nombre": "SATA",
+      "logo": "/img/patrocinadores/sata.webp",
+      "historico": false
+    },
+    {
+      "nombre": "KTM",
+      "logo": "/img/patrocinadores/ktm-1.webp",
+      "historico": false
+    },
+    {
+      "nombre": "Husqvarna",
+      "logo": "/img/Logo Husqvarna cuadrado.png",
+      "historico": false
+    },
+    {
+      "nombre": "GasGas",
+      "logo": "/img/Logo GASGAS CUADRADO.png",
+      "historico": false
+    },
+    {
+      "nombre": "CFMOTO",
+      "logo": "/img/patrocinadores/logo-cfmoto-hzl-blanco.webp",
+      "historico": false
+    },
+    {
+      "nombre": "Vento",
+      "logo": "/img/patrocinadores/vento.png",
+      "historico": false
+    },
+    {
+      "nombre": "Dunlop",
+      "logo": "/img/patrocinadores/dunlop.png",
+      "historico": false
     },
     {
       "nombre": "Street Brothers",
-      "logo": "/img/patrocinadores/street-brother.webp"
+      "logo": "/img/patrocinadores/street-brother.webp",
+      "historico": false
+    },
+    {
+      "nombre": "100%",
+      "logo": "/img/patrocinadores/100-percent.png",
+      "historico": false
+    },
+    {
+      "nombre": "FLY Racing",
+      "logo": "/img/patrocinadores/fly-racing.png",
+      "historico": false
+    },
+    {
+      "nombre": "Sherco",
+      "logo": "/img/patrocinadores/sherco.webp",
+      "historico": false
+    },
+    {
+      "nombre": "Choho",
+      "logo": "/img/patrocinadores/choho.png",
+      "historico": false
+    },
+    {
+      "nombre": "PowerPRO",
+      "logo": "/img/patrocinadores/powerpro.png",
+      "historico": false
+    },
+    {
+      "nombre": "Insta360",
+      "logo": "/img/patrocinadores/insta360.png",
+      "historico": false
+    },
+    {
+      "nombre": "N2 Suspension Work",
+      "logo": "/img/patrocinadores/n2-suspension-work-1.webp",
+      "historico": false
+    },
+    {
+      "nombre": "FOX",
+      "logo": "/img/patrocinadores/fox.png",
+      "historico": false
+    },
+    {
+      "nombre": "LGP",
+      "logo": "/img/patrocinadores/lgp.webp",
+      "historico": false
+    },
+    {
+      "nombre": "Aprilia",
+      "logo": "/img/patrocinadores/aprilia.png",
+      "historico": false
+    },
+    {
+      "nombre": "Publimotos",
+      "logo": "/img/patrocinadores/publimotos.webp",
+      "historico": false
+    },
+    {
+      "nombre": "Terpel GT Extra 98",
+      "logo": "/img/patrocinadores/gp-extra.webp",
+      "historico": true
+    },
+    {
+      "nombre": "AKT Motos",
+      "logo": "/img/patrocinadores/akt-moto.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Grupo UMA",
+      "logo": "/img/patrocinadores/grupo-uma.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Pulsar",
+      "logo": "/img/patrocinadores/pulsar2.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Boxer",
+      "logo": "/img/patrocinadores/boxer.webp",
+      "historico": true
+    },
+    {
+      "nombre": "TVS",
+      "logo": "/img/patrocinadores/tvs.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Honda",
+      "logo": "/img/patrocinadores/honda.webp",
+      "historico": true
+    },
+    {
+      "nombre": "BMW Motorrad",
+      "logo": "/img/patrocinadores/bmw.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Ducati",
+      "logo": "/img/patrocinadores/ducati.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Royal Enfield",
+      "logo": "/img/patrocinadores/royal-enfield.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Benelli",
+      "logo": "/img/patrocinadores/benelli.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Kove",
+      "logo": "/img/patrocinadores/kove.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Ford",
+      "logo": "/img/patrocinadores/logo_ford_singnature-blanco.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Castrol",
+      "logo": "/img/patrocinadores/castrol.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Metzeler",
+      "logo": "/img/patrocinadores/metzeler.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Electrolit",
+      "logo": "/img/LOGO_ELECTROLIT_BLANCO_rgb.png",
+      "historico": true
+    },
+    {
+      "nombre": "Alpinestars",
+      "logo": "/img/patrocinadores/alpinestars.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Acerbis",
+      "logo": "/img/patrocinadores/acerbis.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Airoh",
+      "logo": "/img/patrocinadores/airoh.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Bell Helmets",
+      "logo": "/img/patrocinadores/bell-helmets.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Fasthouse",
+      "logo": "/img/patrocinadores/fasthouse-1.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Spartan Helmets",
+      "logo": "/img/patrocinadores/spartan-helmets.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Inducascos",
+      "logo": "/img/patrocinadores/inducascos.webp",
+      "historico": true
+    },
+    {
+      "nombre": "ADT Motowear",
+      "logo": "/img/patrocinadores/adt.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Muc-Off",
+      "logo": "/img/patrocinadores/muc-off.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Forteza",
+      "logo": "/img/patrocinadores/forteza.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Vitrix",
+      "logo": "/img/patrocinadores/vitrix.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Magna",
+      "logo": "/img/patrocinadores/magna.webp",
+      "historico": true
+    },
+    {
+      "nombre": "Stanley",
+      "logo": "/img/Stanley.png",
+      "historico": true
+    },
+    {
+      "nombre": "Motos & Accesorios",
+      "logo": "/img/patrocinadores/motos-y-accesorios-1.webp",
+      "historico": true
     }
   ]
 }
